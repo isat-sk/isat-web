@@ -719,3 +719,11 @@ body{margin:0}
 .isat-web .page-hero::after{background:linear-gradient(90deg,#001F5B,#0092FF 45%,rgba(0,146,255,0))}
 .isat-web .ftr{background:#001F5B}
 .isat-web .ftr-top{border-bottom-color:rgba(255,255,255,.14)}
+
+/* skúška: rovnaké rozostupy medzi sekciami na úvodnej stránke (88 px, na mobile 64 px) */
+.isat-web .modules .panel{padding-bottom:88px}
+.isat-web section.why{padding-top:88px}
+@media (max-width:640px){
+  .isat-web .modules .panel{padding-bottom:64px}
+  .isat-web section.why{padding-top:64px}
+}
