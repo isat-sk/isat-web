@@ -67,6 +67,17 @@ body{margin:0}
 .isat-web .menu-toggle{display:none}
 .isat-web .mob-only{display:none}
 .isat-web .burger{display:none}
+/* skúška: tmavomodrá a o niečo vyššia hlavička na úvodnej stránke, biele logo */
+.isat-web .hdr.hdr-tmava{background:var(--navy);box-shadow:0 8px 24px rgba(11,35,80,.25)}
+.isat-web .hdr-tmava .topbar{border-bottom:1px solid rgba(255,255,255,.12)}
+.isat-web .hdr-tmava > .wrap{min-height:104px}
+.isat-web .hdr-tmava .logo{height:60px;border-right-color:rgba(255,255,255,.2)}
+.isat-web .hdr-tmava .logo img{height:60px}
+.isat-web .hdr-tmava .nav>li>a{color:#fff;font-size:17px}
+.isat-web .hdr-tmava .nav>li>a:hover{color:#9CC3FF}
+.isat-web .hdr-tmava .icon-btn{color:#fff}
+.isat-web .hdr-tmava .icon-btn:hover{background:rgba(255,255,255,.1)}
+.isat-web .hdr-tmava .btn-primary{background:var(--blue)}
 
 /* ---------- Tlačidlá ---------- */
 .isat-web .btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:16px;border-radius:12px;padding:14px 24px;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
@@ -629,6 +640,8 @@ body{margin:0}
   .isat-web .hdr > .wrap{display:flex;position:relative}
   .isat-web .menu-toggle:checked ~ .nav{display:flex;flex-direction:column;align-items:stretch;position:absolute;max-height:calc(100vh - 88px);overflow-y:auto;left:0;right:0;top:88px;background:#fff;padding:12px 24px 20px;box-shadow:0 20px 30px rgba(11,35,80,.12);max-height:calc(100vh - 140px);overflow-y:auto}
   .isat-web .menu-toggle:checked ~ .nav .mob-only{display:block}
+  .isat-web .hdr-tmava .menu-toggle:checked ~ .nav>li>a{color:var(--ink);font-size:16px}
+  .isat-web .hdr-tmava .menu-toggle:checked ~ .nav{top:104px;max-height:calc(100vh - 104px)}
   .isat-web .sub,.isat-web .nav>li:hover .sub-wide,.isat-web .nav>li:focus-within .sub-wide{position:static;display:block;min-width:0;border:0;box-shadow:none;padding:0 0 0 14px}
   .isat-web .sub small{display:none}
   .isat-web .ftr .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -709,3 +722,8 @@ body{margin:0}
   .isat-web .marquee [aria-hidden="true"]{display:none}
   .isat-web .marquee-stop{display:none}
 }
+
+/* skúška: podstránky modulov bez fotiek – zostáva len farba pozadia */
+.isat-web .page-hero.bez-fotky{background:#F3F6FB !important}
+.isat-web .page-hero.bez-fotky::before{content:none !important}
+.isat-web .prax-foto.bez-fotky{background-image:none !important}
