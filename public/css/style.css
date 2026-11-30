@@ -709,3 +709,11 @@ body{margin:0}
   .isat-web .marquee [aria-hidden="true"]{display:none}
   .isat-web .marquee-stop{display:none}
 }
+
+/* skúška: hlavný nadpis na úvodnej stránke na strede obrazovky */
+.isat-web .hero .wrap{justify-content:center}
+.isat-web .hero-text{max-width:880px;text-align:center}
+.isat-web .hero p.lead-hero{margin-left:auto;margin-right:auto}
+.isat-web .hero-text .accent{margin-left:auto;margin-right:auto}
+.isat-web .hero-text .ctas{justify-content:center}
+.isat-web .hero-media::after{background:radial-gradient(ellipse at center,rgba(255,255,255,.94) 0%,rgba(255,255,255,.86) 50%,rgba(255,255,255,.6) 100%)}
