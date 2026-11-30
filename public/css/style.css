@@ -734,3 +734,9 @@ body{margin:0}
 .isat-web .stat::before{content:none}
 .isat-web .stat span{order:-1;color:#0072C6;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .isat-web .stat b{margin-top:auto;color:#001F5B}
+
+/* skúška: väčšia medzera medzi hlavičkou a nadpisom na úvode (po odstránení štítku ISAT-Holding) */
+.isat-web .hero .wrap{padding-top:120px}
+@media (max-width:980px){
+  .isat-web .hero .wrap{padding-top:80px}
+}
