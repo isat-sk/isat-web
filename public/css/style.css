@@ -734,3 +734,11 @@ body{margin:0}
 .isat-web .stat::before{content:none}
 .isat-web .stat span{order:-1;color:#0072C6;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .isat-web .stat b{margin-top:auto;color:#001F5B}
+
+/* skúška: všetky karty na webe v štýle šablóny – biela karta, zlatý pruh vľavo, jemný tieň */
+.isat-web :is(.svc,.mod,.ev,.cta-card,.features li,.quick-card,.side-card,.person,.companies li,.prax-body li){background:#fff;border:0;border-left:5px solid #DDA23C;border-radius:16px;box-shadow:0 10px 30px rgba(0,31,91,.10)}
+.isat-web :is(.svc,.mod,.ev,.cta-card,.features li,.quick-card,.side-card,.person,.companies li,.prax-body li):hover{border-left-color:#DDA23C}
+/* V praxi: farebné varianty sekcií majú vlastné pozadie a okraj kariet – karty ostávajú biele so zlatým pruhom */
+.isat-web .prax-body li{background:#fff !important;border-left-color:#DDA23C !important}
+/* nadtitulok v karte (napr. „Zavolajte nám“) ako v šablóne – modré veľké písmená */
+.isat-web .quick-card small{color:#0072C6;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
