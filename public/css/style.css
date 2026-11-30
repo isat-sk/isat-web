@@ -709,31 +709,6 @@ body{margin:0}
   .isat-web .marquee-stop{display:none}
 }
 
-/* skúška: hlavný nadpis na úvodnej stránke na strede obrazovky */
-.isat-web .hero .wrap{justify-content:center}
-.isat-web .hero-text{max-width:880px;text-align:center}
-.isat-web .hero p.lead-hero{margin-left:auto;margin-right:auto}
-.isat-web .hero-text .accent{margin-left:auto;margin-right:auto}
-.isat-web .hero-text .ctas{justify-content:center}
-.isat-web .hero-media::after{background:radial-gradient(ellipse at center,rgba(255,255,255,.94) 0%,rgba(255,255,255,.86) 50%,rgba(255,255,255,.6) 100%)}
-/* skúška: moderná ukážka systému nad nadpisom – okná programu a mobil so screenshotmi */
-.isat-web .ukazka{position:relative;width:min(100%,640px);aspect-ratio:16/9;margin:0 auto 40px}
-.isat-web .ukazka::before{content:"";position:absolute;inset:8% 10%;background:radial-gradient(closest-side,rgba(0,146,255,.35),rgba(0,146,255,0));filter:blur(30px)}
-.isat-web .okno{position:absolute;display:flex;flex-direction:column;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px rgba(0,31,91,.08),0 30px 60px -24px rgba(0,31,91,.45)}
-.isat-web .okno-lista{display:flex;gap:6px;padding:8px 12px;background:#F4F7FB;border-bottom:1px solid #E3E9F3}
-.isat-web .okno-lista i{width:8px;height:8px;border-radius:50%;background:#CFD7E3}
-.isat-web .okno img{display:block;flex:1;min-height:0;width:100%;object-fit:cover;object-position:left top}
-.isat-web .okno-sklad{left:0;top:0;width:70%;height:84%}
-.isat-web .okno-mapa{right:11%;bottom:0;width:34%;height:80%}
-.isat-web .mobil{position:absolute;right:0;bottom:-6%;width:17%;aspect-ratio:292/664;border:5px solid #0B1220;border-radius:24px;overflow:hidden;background:#0B1220;box-shadow:0 24px 44px -16px rgba(0,31,91,.55)}
-.isat-web .mobil img{display:block;width:100%;height:100%;object-fit:cover}
-@media (max-width:640px){
-  .isat-web .mobil{border-width:3px;border-radius:14px}
-  .isat-web .okno{border-radius:10px}
-  .isat-web .okno-lista{padding:5px 8px;gap:4px}
-  .isat-web .okno-lista i{width:5px;height:5px}
-}
-
 /* skúška: farebná kombinácia z firemných farieb ISAT (tmavomodrá #001F5B, modrá #0092FF, sivá #555B65)
    – #0092FF je na bielom pozadí málo kontrastná pre drobný text, preto odkazy a nadtitulky majú jej tmavší odtieň #0072C6 */
 .isat-web{--navy:#001F5B;--navy-2:#001F5B;--blue:#0072C6;--ink:#001F5B;--text:#555B65;--muted:#555B65;--bg-soft:#EEF6FF;--line:#DCE3EC}
