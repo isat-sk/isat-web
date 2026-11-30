@@ -709,3 +709,12 @@ body{margin:0}
   .isat-web .marquee [aria-hidden="true"]{display:none}
   .isat-web .marquee-stop{display:none}
 }
+
+/* skúška: nadpisy a úvodné texty zarovnané na stred (len na porovnanie) */
+.isat-web main .eyebrow,.isat-web main h1,.isat-web main h2,.isat-web main .lead,.isat-web main .text p,.isat-web main .vyhody-h{text-align:center}
+.isat-web main .lead,.isat-web main .text p{margin-left:auto;margin-right:auto}
+.isat-web .page-hero-in{flex-direction:column;align-items:center;text-align:center}
+.isat-web main .ctas{justify-content:center}
+.isat-web .hero-text{text-align:center}
+.isat-web .hero-text .accent{margin-left:auto;margin-right:auto}
+.isat-web .hero-text .ctas{justify-content:center}
