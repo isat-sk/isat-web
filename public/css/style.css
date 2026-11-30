@@ -733,3 +733,14 @@ body{margin:0}
   .isat-web .okno-lista{padding:5px 8px;gap:4px}
   .isat-web .okno-lista i{width:5px;height:5px}
 }
+
+/* skúška: farebná kombinácia z firemných farieb ISAT (tmavomodrá #001F5B, modrá #0092FF, sivá #555B65)
+   – #0092FF je na bielom pozadí málo kontrastná pre drobný text, preto odkazy a nadtitulky majú jej tmavší odtieň #0072C6 */
+.isat-web{--navy:#001F5B;--navy-2:#001F5B;--blue:#0072C6;--ink:#001F5B;--text:#555B65;--muted:#555B65;--bg-soft:#EEF6FF;--line:#DCE3EC}
+.isat-web .btn-primary{box-shadow:0 8px 20px rgba(0,31,91,.28)}
+.isat-web .btn-primary:hover{background:#0072C6}
+.isat-web .hero h1 span{color:#0092FF}
+.isat-web .accent{background:linear-gradient(90deg,#001F5B,#0092FF)}
+.isat-web .page-hero::after{background:linear-gradient(90deg,#001F5B,#0092FF 45%,rgba(0,146,255,0))}
+.isat-web .ftr{background:#001F5B}
+.isat-web .ftr-top{border-bottom-color:rgba(255,255,255,.14)}
