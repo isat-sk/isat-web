@@ -709,3 +709,8 @@ body{margin:0}
   .isat-web .marquee [aria-hidden="true"]{display:none}
   .isat-web .marquee-stop{display:none}
 }
+
+/* skúška: podstránky modulov bez fotiek – zostáva len farba pozadia */
+.isat-web .page-hero.bez-fotky{background:#F3F6FB !important}
+.isat-web .page-hero.bez-fotky::before{content:none !important}
+.isat-web .prax-foto.bez-fotky{background-image:none !important}
