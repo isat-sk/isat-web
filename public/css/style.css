@@ -87,7 +87,6 @@ body{margin:0}
 }
 .isat-web .hero .wrap{position:relative;min-height:600px;display:flex;align-items:center;padding-top:72px;padding-bottom:150px}
 .isat-web .hero-text{max-width:660px;position:relative;z-index:2}
-.isat-web .hero-tag{display:inline-block;margin:0 0 18px;padding:6px 14px;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;font-size:15px;letter-spacing:.02em}
 .isat-web .hero h1{margin:0;font-size:clamp(34px,4.6vw,62px);line-height:1.08;font-weight:800;letter-spacing:-.03em;color:var(--navy)}
 .isat-web .hero h1 span{color:var(--blue)}
 .isat-web .accent{width:84px;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--navy-2),#4F97F0);margin:28px 0}
@@ -708,6 +707,38 @@ body{margin:0}
   .isat-web .marquee .logos > li{flex:0 0 calc((100% - (var(--stlpce) - 1) * 16px) / var(--stlpce))}
   .isat-web .marquee [aria-hidden="true"]{display:none}
   .isat-web .marquee-stop{display:none}
+}
+
+/* skúška: farebná kombinácia z firemných farieb ISAT (tmavomodrá #001F5B, modrá #0092FF, sivá #555B65)
+   – #0092FF je na bielom pozadí málo kontrastná pre drobný text, preto odkazy a nadtitulky majú jej tmavší odtieň #0072C6 */
+.isat-web{--navy:#001F5B;--navy-2:#001F5B;--blue:#0072C6;--ink:#001F5B;--text:#555B65;--muted:#555B65;--bg-soft:#EEF6FF;--line:#DCE3EC}
+.isat-web .btn-primary{box-shadow:0 8px 20px rgba(0,31,91,.28)}
+.isat-web .btn-primary:hover{background:#0072C6}
+.isat-web .hero h1 span{color:#0092FF}
+.isat-web .accent{background:linear-gradient(90deg,#001F5B,#0092FF)}
+.isat-web .page-hero::after{background:linear-gradient(90deg,#001F5B,#0092FF 45%,rgba(0,146,255,0))}
+.isat-web .ftr{background:#001F5B}
+.isat-web .ftr-top{border-bottom-color:rgba(255,255,255,.14)}
+
+/* skúška: rovnaké rozostupy medzi sekciami na úvodnej stránke (88 px, na mobile 64 px) */
+.isat-web .modules .panel{padding-bottom:88px}
+.isat-web section.why{padding-top:88px}
+@media (max-width:640px){
+  .isat-web .modules .panel{padding-bottom:64px}
+  .isat-web section.why{padding-top:64px}
+}
+
+/* skúška: karty s číslami (2005, 1 200+, 100 000) v štýle šablóny – biela karta, farebný pruh vľavo,
+   nadtitulok veľkými písmenami nad veľkým číslom */
+.isat-web .stat{display:flex;flex-direction:column;gap:6px;padding:24px 26px;border:0;border-left:5px solid #DDA23C;border-radius:16px;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.18);-webkit-backdrop-filter:none;backdrop-filter:none}
+.isat-web .stat::before{content:none}
+.isat-web .stat span{order:-1;color:#0072C6;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.isat-web .stat b{margin-top:auto;color:#001F5B}
+
+/* skúška: väčšia medzera medzi hlavičkou a nadpisom na úvode (po odstránení štítku ISAT-Holding) */
+.isat-web .hero .wrap{padding-top:120px}
+@media (max-width:980px){
+  .isat-web .hero .wrap{padding-top:80px}
 }
 
 /* skúška: podstránky modulov bez fotiek – zostáva len farba pozadia */
