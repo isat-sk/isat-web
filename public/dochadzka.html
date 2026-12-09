@@ -2,313 +2,169 @@
 <html lang="sk">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dochádzka – elektronická evidencia pracovného času v systéme ISAT-Holding | ISAT-Holding</title>
 <meta name="description" content="Elektronická evidencia pracovného času v systéme ISAT-Holding. Modul systému ISAT-Holding.">
-<!-- Texty v [HRANATÝCH ZÁTVORKÁCH] treba doplniť. Hlavička a pätička sú rovnaké na všetkých stránkach – pri zmene upravte všetky. -->
+<meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;display=swap">
+<link rel="stylesheet" href="css/isat.css">
+<script>document.documentElement.className += ' js';</script>
 </head>
 <body>
-
-<div class="isat-web">
-
-  <!-- ===== HLAVIČKA ===== -->
-  <header class="hdr">
-    <div class="topbar">
-      <div class="wrap">
-        <a href="tel:+421911761114"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 114</a>
-        <a href="mailto:isat@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>isat@isat.sk</a>
-        <a href="vzdialena-podpora.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-headset"/></svg>Vzdialená podpora</a>
-        <ul class="lang" aria-label="Jazyk webu">
-          <li><span aria-current="true">SK<span class="sr"> – slovenčina</span></span></li>
-          <li><a href="#" hreflang="en" lang="en">EN<span class="sr"> – English version</span></a></li>
-        </ul>
+<a class="preskocit" href="#obsah">Preskočiť na obsah</a>
+<div class="pruh"><div class="obal">
+  <a href="tel:+421911761114"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg><span>+421 911 761 114</span></a>
+  <a href="mailto:isat@isat.sk" aria-label="E-mail isat@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg><span class="skryt-male">isat@isat.sk</span></a>
+  <a href="vzdialena-podpora.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-headset"/></svg><span>Vzdialená podpora</span></a>
+  <div class="jazyky jazyky--pruh" role="group" aria-label="Jazyk stránky"><span class="jazyk je-aktivny" aria-current="true">SK</span><span class="jazyk" lang="en" title="English version coming soon">EN<span class="sr"> – English version coming soon</span></span></div>
+</div></div>
+<header class="hlavicka"><div class="obal">
+  <a class="logo" href="index.html"><img src="img/isat-logo.svg" alt="ISAT – úvodná stránka" width="119" height="34"></a>
+  <button class="menu-prepinac" type="button" aria-expanded="false" aria-controls="navigacia"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-menu"/></svg><span>Menu</span></button>
+  <nav class="navigacia" id="navigacia" aria-label="Hlavné menu">
+    <details class="nav-drop je-aktivne">
+      <summary class="nav-odkaz">ISAT-Holding <svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-chev"/></svg></summary>
+      <div class="mega">
+        <div class="mega-stlpce">
+          <a class="mega-odkaz" href="agrocont.html"><b>AgroCont</b><span>Agronomická evidencia</span></a>
+          <a class="mega-odkaz" href="vykazy-prac.html"><b>Výkazy prác</b><span>Práca a mechanizácia</span></a>
+          <a class="mega-odkaz" href="kataster-net.html"><b>Kataster_NET</b><span>Pozemky a nájomné zmluvy</span></a>
+          <a class="mega-odkaz" href="podatelna-gsaa.html"><b>Podateľňa GSAA</b><span>Podklady k žiadosti o platby</span></a>
+          <a class="mega-odkaz" href="dochadzka.html"><b>Dochádzka</b><span>Evidencia pracovného času</span></a>
+          <a class="mega-odkaz" href="el-vaha.html"><b>El.VÁHA</b><span>Prenos z mostovej váhy</span></a>
+          <a class="mega-odkaz" href="mapy.html"><b>MAPY</b><span>Pozemky a práce na mape</span></a>
+          <a class="mega-odkaz" href="sklad.html"><b>Sklad</b><span>Zásoby a skladové pohyby</span></a>
+          <a class="mega-odkaz" href="ams.html"><b>AMS</b><span>Fotodokumentácia parciel</span></a>
+          <a class="mega-odkaz" href="info-spravca.html"><b>Info-Správca</b><span>Sledovanie termínov a udalostí</span></a>
+          <a class="mega-odkaz" href="spravca-az.html"><b>Správca-AZ</b><span>Záznamy z terénu v mobile</span></a>
+          <a class="mega-odkaz" href="evidencia-zvierat.html"><b>Evidencia zvierat</b><span>Stavy a pohyb zvierat</span></a>
+          <a class="mega-odkaz" href="obedy.html"><b>Obedy</b><span>Stravovanie zamestnancov</span></a>
+        </div>
+        <p class="mega-pata"><a class="odkaz" href="moduly.html">Všetky moduly <svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></p>
       </div>
+    </details>
+    <a class="nav-odkaz" href="sluzby.html">Služby</a>
+    <a class="nav-odkaz" href="skolenia-a-seminare.html">Školenia</a>
+    <a class="nav-odkaz" href="aktuality.html">Aktuality</a>
+    <a class="nav-odkaz" href="o-nas.html">O nás</a>
+    <a class="nav-odkaz" href="kontakty.html">Kontakty</a>
+    <a class="tlacidlo tlacidlo--hlavne nav-zona" href="https://spravca.isatplus.sk/Login.aspx"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-user"/></svg>Klientská zóna</a>
+    <div class="jazyky jazyky--menu" role="group" aria-label="Jazyk stránky"><span class="jazyk je-aktivny" aria-current="true">SK</span><span class="jazyk" lang="en" title="English version coming soon">EN<span class="sr"> – English version coming soon</span></span></div>
+  </nav>
+</div></header>
+<main id="obsah" class="obsah--uzsi">
+
+<section class="titul titul--foto titul--mensia"><div class="obal">
+  <nav class="omrvinky" aria-label="Ste tu"><ol><li><a href="index.html">Úvod</a></li><li><a href="isat-holding.html">ISAT-Holding</a></li><li aria-current="page"><span class="omrvinky-bodka" aria-hidden="true"></span>Dochádzka</li></ol></nav>
+  <div class="titul-mriezka">
+    <div class="titul-text">
+      <span class="modul-ikona titul-ikona"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-users"/></svg></span><h1>Dochádzka</h1>
+      <p class="titul-podnadpis">Elektronická evidencia pracovného času v systéme ISAT-Holding</p>
+      
+      
     </div>
-    <div class="wrap">
-      <a class="logo" href="/" aria-label="ISAT – úvod">
-        <img src="img/isat-logo.svg" alt="ISAT" width="181" height="52">
-      </a>
+    <figure class="titul-foto"><img src="img/dochadzka-pole.webp" alt="" width="1280" height="720" fetchpriority="high"></figure>
+  </div>
+</div></section>
 
-      <input type="checkbox" id="isat-menu" class="menu-toggle sr">
-      <label for="isat-menu" class="burger icon-btn" aria-label="Menu">
-        <svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-menu"/></svg>
-      </label>
+<section class="sekcia"><div class="obal uvod-modulu">
+  <div class="text-stlpec"><p class="lead">Dochádzka je modul systému ISAT-Holding na elektronickú evidenciu príchodov, odchodov a pracovného času zamestnancov. Zamestnanci zaznamenávajú dochádzku prostredníctvom mobilu alebo tabletu. Zodpovední pracovníci majú priebežný prehľad o prítomnosti zamestnancov a ekonomický úsek získava podklady na spracovanie miezd.</p><p>Modul je vhodný pre podniky s jedným pracoviskom aj s viacerými strediskami. V poľnohospodárskej prevádzke sa dá využiť aj pri práci na vzdialených pracoviskách, kde je praktickejšie zaznamenať dochádzku mobilom priamo na mieste.</p></div>
+  <figure class="snimka"><div class="snimka-lista"><i></i><i></i><i></i>Dochádzka</div><div class="snimka-telo"><span class="kruh"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-laptop"/></svg></span><p><b>Ukážka obrazovky Dochádzka</b><small>Snímku obrazovky doplníme.</small></p></div></figure>
+</div></section>
 
-      <ul class="nav" aria-label="Hlavné menu">
-        <li><a href="isat-holding.html">ISAT-Holding <svg class="ic chev" aria-hidden="true"><use href="img/ikony.svg#isat-i-chev"/></svg></a>
-          <div class="sub sub-wide">
-            <a href="agrocont.html">AgroCont <small>Agronomická evidencia</small></a>
-            <a href="spravca-az.html">Správca-AZ <small>Záznamy z terénu v mobile</small></a>
-            <a href="vykazy-prac.html">Výkazy prác <small>Práca a mechanizácia</small></a>
-            <a href="dochadzka.html">Dochádzka <small>Evidencia pracovného času</small></a>
-            <a href="mapy.html">MAPY <small>Pozemky a práce na mape</small></a>
-            <a href="sklad.html">Sklad <small>Zásoby a skladové pohyby</small></a>
-            <a href="el-vaha.html">El.VÁHA <small>Prenos z mostovej váhy</small></a>
-            <a href="podatelna-gsaa.html">Podateľňa GSAA <small>Podklady k žiadosti o platby</small></a>
-            <a href="kataster-net.html">Kataster_NET <small>Pozemky a nájomné zmluvy</small></a>
-            <a href="ams.html">AMS <small>Fotodokumentácia parciel</small></a>
-            <a href="evidencia-zvierat.html">Evidencia zvierat <small>Stavy a pohyb zvierat</small></a>
-            <a href="moduly.html">A ďalšie moduly <small>Info-Správca, Obedy, Emisie…</small></a>
-          </div>
-        </li>
-        <li><a href="sluzby.html">Služby</a></li>
-        <li><a href="skolenia-a-seminare.html">Školenia</a></li>
-        <li><a href="o-nas.html">O nás</a></li>
-        <li><a href="kontakty.html">Kontakt</a></li>
-        <li class="mob-only"><a href="https://spravca.isatplus.sk/Login.aspx">Klientská zóna</a></li>
-      </ul>
+<section class="sekcia sekcia--plocha" aria-labelledby="prinosy-nadpis"><div class="obal">
+  <div class="hlava-sekcie"><h2 class="nadpis" id="prinosy-nadpis">Pracovný čas pod kontrolou bez papierových hárkov</h2></div>
+  <ul class="prinosy"><li class="prinos"><h3><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-check"/></svg><span>Záznam na pracovisku aj v teréne</span></h3><p>Spoločný tablet v stredisku alebo mobil na vzdialenom pracovisku – záznamy sa zídu v jednej evidencii.</p></li><li class="prinos"><h3><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-check"/></svg><span>Prehľad o prítomnosti kedykoľvek</span></h3><p>Vedúci pracovník priebežne vidí, kto je v práci, a vie sa vrátiť ku konkrétnemu dňu.</p></li><li class="prinos"><h3><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-check"/></svg><span>Rozdiely zachytíte pred uzávierkou</span></h3><p>Saldo hodín ukáže, kde sa evidovaný čas líši od fondu pracovného času.</p></li><li class="prinos"><h3><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-check"/></svg><span>Podklady pre mzdy bez prepisovania</span></h3><p>Mzdový úsek pripraví súhrny za zamestnancov priamo z elektronických záznamov.</p></li></ul>
+</div></section>
+<section class="sekcia" aria-label="Funkcie modulu Dochádzka"><div class="obal funkcie-mriezka funkcie-mriezka--plna">
+  <div><div class="skupina-funkcii"><h2 class="nadpis nadpis--maly">Hlavné funkcie modulu Dochádzka</h2><div class="funkcie"><details class="funkcia"><summary><h3>Evidencia príchodov a odchodov cez mobil alebo tablet</h3><span class="funkcia-suhrn">Príchod a odchod zaznamenáte na tablete v stredisku alebo v mobile.</span><span class="funkcia-plus"><svg class="plus" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="funkcia-telo"><p>Zamestnanec zaznamená príchod pri nástupe do práce a odchod pri jej ukončení. Podnik môže podľa organizácie prevádzky využívať spoločný tablet na pracovisku alebo mobilné zariadenia pri práci v teréne. Záznamy z jednotlivých pracovísk sa sústreďujú v jednej evidencii.</p></div></details><details class="funkcia"><summary><h3>Žiadanky na dovolenku, P, PN a OČR</h3><span class="funkcia-suhrn">Zamestnanci žiadajú o voľno priamo v aplikácii, vedenie potvrdí v mobile.</span><span class="funkcia-plus"><svg class="plus" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="funkcia-telo"><p>Zamestnanci môžu žiadať o dovolenku, P, PN alebo OČR priamo v aplikácii. Vedeniu príde notifikácia na mobil a žiadanku potvrdí. Zamestnanci vidia len svoj pracovný čas a svoje žiadanky. Vedenie má prístup k štatistikám a rýchlym prehľadom o zamestnancoch – napríklad koľko dní dovolenky im ešte zostáva.</p></div></details><details class="funkcia"><summary><h3>Priebežný prehľad o prítomnosti zamestnancov</h3><span class="funkcia-suhrn">Vedúci vidí, kto je v práci, aj spätne za konkrétny deň.</span><span class="funkcia-plus"><svg class="plus" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="funkcia-telo"><p>Vedúci pracovník má k dispozícii aktuálny prehľad zaznamenaných príchodov a odchodov. Môže priebežne sledovať prítomnosť zamestnancov a pri príprave mesačných podkladov sa vrátiť ku konkrétnemu dňu a skontrolovať jeho záznamy.</p></div></details><details class="funkcia"><summary><h3>Prehľad pracovného času a saldo hodín</h3><span class="funkcia-suhrn">Saldo hodín ukáže rozdiel oproti fondu pracovného času.</span><span class="funkcia-plus"><svg class="plus" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="funkcia-telo"><p>Saldo vyjadruje rozdiel medzi evidovaným pracovným časom a nastaveným fondom pracovného času za vybrané obdobie. Kladné saldo znamená, že evidovaný čas je vyšší ako fond, záporné, že je nižší. Prehľad pomáha nájsť rozdiely, ktoré treba preveriť pred spracovaním dochádzky.</p></div></details><details class="funkcia"><summary><h3>Podklady na spracovanie miezd</h3><span class="funkcia-suhrn">Súhrny za zamestnancov a export údajov pre mzdový úsek.</span><span class="funkcia-plus"><svg class="plus" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="funkcia-telo"><p>Ekonomický alebo mzdový úsek pripraví z dochádzkovej evidencie súhrnné podklady za jednotlivých zamestnancov a údaje môže exportovať na ďalšie spracovanie. Kontrola vychádza z elektronických záznamov o príchodoch a odchodoch, takže odpadá ručné prepisovanie. Výstupy z dochádzky prispôsobujeme požiadavkám používateľov.</p></div></details></div></div></div>
+</div></section>
+<section class="sekcia sekcia--modra trasa-dva-riadky" aria-labelledby="prax-nadpis"><div class="obal">
+  <div class="hlava-sekcie"><h2 class="nadpis" id="prax-nadpis">Dochádzka a žiadanky v mobile</h2><p class="lead">Príchody, odchody aj neprítomnosti zamestnancov máte v jednom systéme – od záznamu na pracovisku až po mzdové podklady.</p></div>
+  <ol class="trasa" style="--n:5"><li><b>Príchod a odchod</b>Zamestnanec zaznamená príchod a odchod z práce na tablete v stredisku alebo v mobile.</li><li><b>Žiadanky</b>Žiadanku na dovolenku, P, PN alebo OČR podá zamestnanec priamo v aplikácii.</li><li><b>Notifikácie na mobil</b>Vedenie dostane upozornenie o novej žiadanke a zamestnanec o tom, že bola schválená.</li><li><b>Online prehľad</b>Vedúci kedykoľvek vidí, kto je práve v práci.</li><li><b>Kontrola a mzdy</b>Zodpovedný pracovník porovná dochádzku s výkazom a ekonomický úsek použije skontrolované údaje na mzdové podklady.</li></ol>
+</div></section>
 
-      <div class="hdr-right">
-        <a class="btn btn-primary" href="https://spravca.isatplus.sk/Login.aspx"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-user"/></svg>Klientská zóna</a>
-      </div>
+<section class="sekcia" aria-labelledby="dalsie-nadpis"><div class="obal">
+  <div class="prepojenia-blok">
+    <div class="hlava-sekcie"><h2 class="nadpis nadpis--maly" id="prepojenia-nadpis">Prepojenia v systéme ISAT-Holding</h2></div>
+    <ul class="prepojenia"><li><a class="prepojenie" href="vykazy-prac.html"><span class="kruh kruh--maly"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-tractor"/></svg></span><span><b>Výkazy prác a Správca-MZ <svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></b>Dochádzka poskytuje údaje o prítomnosti a pracovnom čase, Výkazy prác o vykonaných činnostiach, výkonoch a strojoch. Zodpovedná osoba porovná dochádzku s výkazmi odoslanými cez Správcu-MZ a preverí prípadné rozdiely.</span></a></li><li><div class="prepojenie"><span class="kruh kruh--maly"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-laptop"/></svg></span><span><b>Mzdový softvér</b>Export údajov z dochádzkovej evidencie na ďalšie spracovanie miezd.</span></div></li></ul>
+  </div>
+  <div class="hlava-sekcie"><h2 class="nadpis nadpis--maly" id="dalsie-nadpis">Ďalšie moduly ISAT-Holding</h2><p class="lead">Moduly navzájom spolupracujú – raz zadané údaje využijete na viacerých miestach.</p></div>
+  <ul class="adresar"><li><a href="agrocont.html"><span><b>AgroCont</b><small>Agronomická evidencia</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="kataster-net.html"><span><b>Kataster_NET</b><small>Pozemky a nájomné zmluvy</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="podatelna-gsaa.html"><span><b>Podateľňa GSAA</b><small>Podklady k žiadosti o platby</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="mapy.html"><span><b>MAPY</b><small>Pozemky a práce na mape</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="sklad.html"><span><b>Sklad</b><small>Zásoby a skladové pohyby</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="ams.html"><span><b>AMS</b><small>Fotodokumentácia parciel</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="vykazy-prac.html"><span><b>Výkazy prác</b><small>Práca a mechanizácia</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="el-vaha.html"><span><b>El.VÁHA</b><small>Prenos z mostovej váhy</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="info-spravca.html"><span><b>Info-Správca</b><small>Sledovanie termínov a udalostí</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="spravca-az.html"><span><b>Správca-AZ</b><small>Záznamy z terénu v mobile</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="evidencia-zvierat.html"><span><b>Evidencia zvierat</b><small>Stavy a pohyb zvierat</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="obedy.html"><span><b>Obedy</b><small>Stravovanie zamestnancov</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="cenova-ponuka.html?typ=prezentacia&amp;modul=emisie"><span><b>Emisie</b><small>Informácie na požiadanie</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="cenova-ponuka.html?typ=prezentacia&amp;modul=planovanie"><span><b>Plánovanie</b><small>Informácie na požiadanie</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li></ul>
+  <div class="pod-adresarom"><a class="odkaz" href="cenova-ponuka.html?typ=prezentacia&amp;modul=dochadzka">Dohodnúť bezplatnú prezentáciu <svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div>
+</div></section>
+
+<section class="sekcia" aria-labelledby="vyzva-nadpis"><div class="obal"><div class="vyzva-panel">
+  <div>
+    <h2 class="nadpis" id="vyzva-nadpis">Neviete, aké moduly potrebujete?</h2>
+    <p class="lead">Ozvite sa nám a dohodneme si bezplatnú prezentáciu systému ISAT-Holding.</p>
+    <ul class="zoznam-fajok">
+      <li><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-check"/></svg>Poradíme, ktoré moduly sa pre váš podnik hodia</li>
+      <li><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-check"/></svg>Systém vám predstavíme bezplatne</li>
+      <li><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-check"/></svg>Pripravíme cenovú ponuku na mieru</li>
+    </ul>
+  </div>
+  <div class="vyzva-akcie">
+    <a class="tlacidlo tlacidlo--hlavne tlacidlo--velke" href="cenova-ponuka.html?modul=dochadzka">Žiadosť o cenovú ponuku <svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+    <a class="tlacidlo tlacidlo--vedlajsie tlacidlo--velke" href="cenova-ponuka.html?typ=prezentacia&amp;modul=dochadzka">Dohodnúť bezplatnú prezentáciu</a>
+    <ul class="kontakt-odkazy">
+      <li><a href="tel:+421911761114"><span class="kruh kruh--maly"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg></span><span><small>Zavolajte nám</small>+421 911 761 114</span></a></li>
+      <li><a href="mailto:isat@isat.sk"><span class="kruh kruh--maly"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg></span><span><small>Napíšte nám</small>isat@isat.sk</span></a></li>
+    </ul>
+  </div>
+</div></div></section>
+</main>
+<footer class="paticka"><div class="obal">
+  <div class="paticka-hlavna">
+    <div class="paticka-firma">
+      <a class="paticka-logo" href="index.html"><img src="img/isat-logo.svg" alt="ISAT – úvodná stránka" width="105" height="30" loading="lazy"></a>
+      <p><strong>ISAT, s.r.o.</strong><br>Radlinského 12, 949 01 Nitra<br><span class="cisla">IČO 35951265 · DIČ 2022047577<br>IČ DPH SK2022047577</span></p>
+      <p class="paticka-kontakt"><a href="tel:+421911761114">+421 911 761 114</a><br><a href="mailto:isat@isat.sk">isat@isat.sk</a></p>
     </div>
-  </header>
-
-  <main>
-    <section class="page-hero bez-fotky s-fotkou foto-dochadzka">
-      <div class="wrap">
-        <nav class="crumbs" aria-label="Kde sa nachádzate">
-          <ol>
-            <li><a href="/">Úvod</a></li>
-            <li><a href="isat-holding.html">ISAT-Holding</a></li>
-            <li><span aria-current="page">Dochádzka</span></li>
-          </ol>
-        </nav>
-        <div class="page-hero-in">
-          <div class="page-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-users"/></svg></div>
-          <div>
-            <div class="eyebrow">Modul systému ISAT-Holding</div>
-            <h1>Dochádzka</h1>
-            <p class="lead">Elektronická evidencia pracovného času v systéme ISAT-Holding</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec">
-      <div class="wrap">
-        <div class="text">
-          <p class="text-lead">Dochádzka je modul systému ISAT-Holding na elektronickú evidenciu príchodov, odchodov a pracovného času zamestnancov. Zamestnanci zaznamenávajú dochádzku prostredníctvom mobilu alebo tabletu. Zodpovední pracovníci majú priebežný prehľad o prítomnosti zamestnancov a ekonomický úsek získava podklady na spracovanie miezd.</p>
-          <p>Modul je vhodný pre podniky s jedným pracoviskom aj s viacerými strediskami. V poľnohospodárskej prevádzke sa dá využiť aj pri práci na vzdialených pracoviskách, kde je praktickejšie zaznamenať dochádzku mobilom priamo na mieste.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec sec-soft vyhody-pas" aria-labelledby="vyhody-nadpis">
-      <div class="wrap">
-        <div class="eyebrow">Prečo Dochádzka</div>
-        <h2 id="vyhody-nadpis">Pracovný čas pod kontrolou bez papierových hárkov</h2>
-        <ul class="vyhody">
-          <li><span class="vyhoda-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-check"/></svg></span><div><b>Záznam na pracovisku aj v teréne</b><span>Spoločný tablet v stredisku alebo mobil na vzdialenom pracovisku – záznamy sa zídu v jednej evidencii.</span></div></li>
-          <li><span class="vyhoda-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-check"/></svg></span><div><b>Prehľad o prítomnosti kedykoľvek</b><span>Vedúci pracovník priebežne vidí, kto je v práci, a vie sa vrátiť ku konkrétnemu dňu.</span></div></li>
-          <li><span class="vyhoda-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-check"/></svg></span><div><b>Rozdiely zachytíte pred uzávierkou</b><span>Saldo hodín ukáže, kde sa evidovaný čas líši od fondu pracovného času.</span></div></li>
-          <li><span class="vyhoda-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-check"/></svg></span><div><b>Podklady pre mzdy bez prepisovania</b><span>Mzdový úsek pripraví súhrny za zamestnancov priamo z elektronických záznamov.</span></div></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="sec" aria-labelledby="funkcie-nadpis">
-      <div class="wrap">
-        <h2 id="funkcie-nadpis" class="vyhody-h">Hlavné funkcie modulu Dochádzka</h2>
-        <ul class="services services-2">
-          <li class="svc">
-            <span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mobile"/></svg></span>
-            <h3 class="svc-h">Evidencia príchodov a odchodov cez mobil alebo tablet</h3>
-            <p class="kratko">Príchod a odchod zaznamenáte na tablete v stredisku alebo v mobile.</p>
-            <details class="viac">
-              <summary><span class="viac-otv">Viac</span><span class="viac-zatv">Menej</span><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-chev"/></svg></summary>
-              <p>Zamestnanec zaznamená príchod pri nástupe do práce a odchod pri jej ukončení. Podnik môže podľa organizácie prevádzky využívať spoločný tablet na pracovisku alebo mobilné zariadenia pri práci v teréne. Záznamy z jednotlivých pracovísk sa sústreďujú v jednej evidencii.</p>
-            </details>
-          </li>
-          <li class="svc">
-            <span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-users"/></svg></span>
-            <h3 class="svc-h">Priebežný prehľad o prítomnosti zamestnancov</h3>
-            <p class="kratko">Vedúci vidí, kto je v práci, aj spätne za konkrétny deň.</p>
-            <details class="viac">
-              <summary><span class="viac-otv">Viac</span><span class="viac-zatv">Menej</span><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-chev"/></svg></summary>
-              <p>Vedúci pracovník má k dispozícii aktuálny prehľad zaznamenaných príchodov a odchodov. Môže priebežne sledovať prítomnosť zamestnancov a pri príprave mesačných podkladov sa vrátiť ku konkrétnemu dňu a skontrolovať jeho záznamy.</p>
-            </details>
-          </li>
-          <li class="svc">
-            <span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-clip"/></svg></span>
-            <h3 class="svc-h">Prehľad pracovného času a saldo hodín</h3>
-            <p class="kratko">Saldo hodín ukáže rozdiel oproti fondu pracovného času.</p>
-            <details class="viac">
-              <summary><span class="viac-otv">Viac</span><span class="viac-zatv">Menej</span><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-chev"/></svg></summary>
-              <p>Saldo vyjadruje rozdiel medzi evidovaným pracovným časom a nastaveným fondom pracovného času za vybrané obdobie. Kladné saldo znamená, že evidovaný čas je vyšší ako fond, záporné, že je nižší. Prehľad pomáha nájsť rozdiely, ktoré treba preveriť pred spracovaním dochádzky.</p>
-            </details>
-          </li>
-          <li class="svc">
-            <span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-doc"/></svg></span>
-            <h3 class="svc-h">Podklady na spracovanie miezd</h3>
-            <p class="kratko">Súhrny za zamestnancov a export údajov pre mzdový úsek.</p>
-            <details class="viac">
-              <summary><span class="viac-otv">Viac</span><span class="viac-zatv">Menej</span><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-chev"/></svg></summary>
-              <p>Ekonomický alebo mzdový úsek pripraví z dochádzkovej evidencie súhrnné podklady za jednotlivých zamestnancov a údaje môže exportovať na ďalšie spracovanie. Kontrola vychádza z elektronických záznamov o príchodoch a odchodoch, takže odpadá ručné prepisovanie.</p>
-            </details>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="sec prax-zelena prax-foto bez-fotky prax-modra" aria-labelledby="prax-nadpis">
-      <div class="wrap prax-in">
-        <div class="prax-uvod">
-          <div class="eyebrow">V praxi</div>
-          <h2 id="prax-nadpis">Dochádzka a žiadanky v mobile</h2>
-          <p class="lead">Príchody, odchody aj neprítomnosti zamestnancov máte v jednom systéme – od záznamu na pracovisku až po mzdové podklady.</p>
-        </div>
-        <ol class="prax-body">
-          <li><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-arrow"/></svg><span><b>Príchod a odchod.</b> Zamestnanec zaznamená príchod a odchod z práce na tablete v stredisku alebo v mobile.</span></li>
-          <li><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-arrow"/></svg><span><b>Žiadanky.</b> Žiadanku na dovolenku, P, PN alebo OČR podá zamestnanec priamo v aplikácii.</span></li>
-          <li><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-arrow"/></svg><span><b>Notifikácie na mobil.</b> Vedenie dostane upozornenie o novej žiadanke a zamestnanec o tom, že bola schválená.</span></li>
-          <li><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-arrow"/></svg><span><b>Online prehľad.</b> Vedúci kedykoľvek vidí, kto je práve v práci.</span></li>
-          <li><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-arrow"/></svg><span><b>Kontrola a mzdy.</b> Zodpovedný pracovník porovná dochádzku s výkazom a ekonomický úsek použije skontrolované údaje na mzdové podklady.</span></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="sec" aria-labelledby="prepojenia-nadpis">
-      <div class="wrap">
-        <h2 id="prepojenia-nadpis" class="vyhody-h">Prepojenia v systéme ISAT-Holding</h2>
-        <ul class="services services-2">
-          <li class="svc">
-            <span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-tractor"/></svg></span>
-            <h3 class="svc-h"><a href="vykazy-prac.html">Výkazy prác a Správca-MZ</a></h3>
-            <p>Dochádzka poskytuje údaje o prítomnosti a pracovnom čase, Výkazy prác o vykonaných činnostiach, výkonoch a strojoch. Zodpovedná osoba porovná dochádzku s výkazmi odoslanými cez Správcu-MZ a preverí prípadné rozdiely.</p>
-          </li>
-          <li class="svc">
-            <span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-doc"/></svg></span>
-            <h3 class="svc-h">Mzdový softvér</h3>
-            <p>Export údajov z dochádzkovej evidencie na ďalšie spracovanie miezd.</p>
-          </li>
-        </ul>
-        <div class="ctas">
-          <a class="btn btn-primary" href="cenova-ponuka.html">Žiadosť o cenovú ponuku</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec sec-soft" aria-labelledby="dalsie-moduly-nadpis">
-      <div class="wrap">
-        <h2 id="dalsie-moduly-nadpis">Ďalšie moduly ISAT-Holding</h2>
-        <p class="lead">Moduly navzájom spolupracujú – raz zadané údaje využijete na viacerých miestach.</p>
-        <nav class="mod-grid" aria-label="Moduly systému ISAT-Holding">
-          <a class="mod" href="agrocont.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-wheat"/></svg><b>AgroCont</b><span>Agronomická evidencia</span></a>
-          <a class="mod" href="spravca-az.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mobile"/></svg><b>Správca-AZ</b><span>Záznamy z terénu v mobile</span></a>
-          <a class="mod" href="vykazy-prac.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-clip"/></svg><b>Výkazy prác</b><span>Práca a mechanizácia</span></a>
-          <a class="mod" href="mapy.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-map"/></svg><b>MAPY</b><span>Pozemky a práce na mape</span></a>
-          <a class="mod" href="sklad.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-store"/></svg><b>Sklad</b><span>Zásoby a skladové pohyby</span></a>
-          <a class="mod" href="el-vaha.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-truck"/></svg><b>El.VÁHA</b><span>Prenos z mostovej váhy</span></a>
-          <a class="mod" href="podatelna-gsaa.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-doc"/></svg><b>Podateľňa GSAA</b><span>Podklady k žiadosti o platby</span></a>
-          <a class="mod" href="kataster-net.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-layers"/></svg><b>Kataster_NET</b><span>Pozemky a nájomné zmluvy</span></a>
-          <a class="mod" href="ams.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-camera"/></svg><b>AMS</b><span>Fotodokumentácia parciel</span></a>
-          <a class="mod" href="evidencia-zvierat.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-cow"/></svg><b>Evidencia zvierat</b><span>Stavy a pohyb zvierat</span></a>
-          <a class="mod mod-more" href="moduly.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-plus"/></svg><b>A ďalšie</b><span>Info-Správca, Obedy, Emisie…</span></a>
-        </nav>
-      </div>
-    </section>
-
-    <!-- ===== VÝZVA NA KONTAKT ===== -->
-    <section class="sec " id="kontakt" aria-labelledby="kontakt-nadpis">
-      <div class="wrap">
-        <div class="cta cta-big">
-          <div class="cta-main">
-            <div class="eyebrow">Bezplatná prezentácia</div>
-            <h2 id="kontakt-nadpis">Neviete, aké moduly potrebujete?</h2>
-            <p>Ozvite sa nám a dohodneme si bezplatnú prezentáciu systému ISAT-Holding.</p>
-            <ul class="cta-points">
-              <li><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-check"/></svg>Poradíme, ktoré moduly sa pre váš podnik hodia</li>
-              <li><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-check"/></svg>Systém vám predstavíme bezplatne</li>
-              <li><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-check"/></svg>Pripravíme cenovú ponuku na mieru</li>
-            </ul>
-          </div>
-          <div class="cta-card">
-            <a class="cta-line" href="tel:+421911761114"><span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg></span><span><small>Zavolajte nám</small><b>+421 911 761 114</b></span></a>
-            <a class="cta-line" href="mailto:isat@isat.sk"><span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg></span><span><small>Napíšte nám</small><b>isat@isat.sk</b></span></a>
-            <a class="btn btn-primary" href="cenova-ponuka.html">Žiadosť o cenovú ponuku <svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-arrow"/></svg></a>
-            <a class="cta-more" href="kontakty.html">Všetky kontakty <svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-arrow"/></svg></a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ===== PÄTIČKA ===== -->
-  <footer class="ftr">
-    <div class="wrap">
-      <div class="ftr-top">
-        <div class="ftr-brand">
-          <img src="img/isat-logo-claim-biele.svg" alt="ISAT – komplexné riešenie informačných systémov a agrotechnológií" width="420" height="69" loading="lazy">
-        </div>
-        <!-- formulár zatiaľ nikam neodosiela – treba ho napojiť na Mailchimp -->
-        <form class="newsletter" action="#" method="post">
-          <h2 class="ftr-h">Odoberajte novinky</h2>
-          <p>Novinky, termíny školení a dôležité lehoty priamo do vašej e-mailovej schránky.</p>
-          <label class="nl-label" for="nl-email">Váš e-mail</label>
-          <div class="nl-row">
-            <input type="email" id="nl-email" name="email" autocomplete="email" placeholder="meno@podnik.sk" required>
-            <button class="btn btn-white" type="submit">Prihlásiť sa</button>
-          </div>
-          <label class="nl-consent"><input type="checkbox" name="suhlas" required> <span>Súhlasím so <a href="ochrana-osobnych-udajov.html">spracúvaním osobných údajov</a>.</span></label>
-        </form>
-      </div>
-      <div class="grid">
-        <div>
-          <h2 class="ftr-h">ISAT, s.r.o.</h2>
-          <address>
-            Radlinského 12, 949 01 Nitra<br>
-            IČO: 35951265<br>
-            DIČ: 2022047577<br>
-            IČ DPH: SK2022047577
-          </address>
-          <a class="ftr-contact" href="tel:+421911761114"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 114</a>
-          <a class="ftr-contact" href="mailto:isat@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>isat@isat.sk</a>
-        </div>
-        <div>
-          <h2 class="ftr-h">Moduly ISAT-Holding</h2>
-          <div class="cols2">
-            <a href="agrocont.html">AgroCont</a>
-            <a href="spravca-az.html">Správca-AZ</a>
-            <a href="vykazy-prac.html">Výkazy prác</a>
-            <a href="dochadzka.html">Dochádzka</a>
-            <a href="mapy.html">MAPY</a>
-            <a href="sklad.html">Sklad</a>
-            <a href="el-vaha.html">El.VÁHA</a>
-            <a href="podatelna-gsaa.html">Podateľňa GSAA</a>
-            <a href="kataster-net.html">Kataster_NET</a>
-            <a href="ams.html">AMS</a>
-            <a href="evidencia-zvierat.html">Evidencia zvierat</a>
-            <a href="moduly.html">A ďalšie</a>
-          </div>
-        </div>
-        <div>
-          <h2 class="ftr-h">Podpora</h2>
-          <a href="vzdialena-podpora.html">Vzdialená podpora</a>
-          <a href="na-stiahnutie.html">Na stiahnutie</a>
-          <a href="skolenia-a-seminare.html">Školenia</a>
-          <a class="ftr-contact" href="https://spravca.isatplus.sk/Login.aspx"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-lock"/></svg>Videonávody <span class="ftr-note">(pre klientov)</span></a>
-          <a href="kontakty.html">Kontakt</a>
-        </div>
-        <div>
-          <h2 class="ftr-h">Sledujte nás</h2>
-          <a class="ftr-social" href="https://www.facebook.com/ISATsro" target="_blank" rel="noopener"><span class="social-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-facebook"/></svg></span>Facebook</a>
-          <a class="ftr-social" href="https://www.instagram.com/isat_sro_nitra/" target="_blank" rel="noopener"><span class="social-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-instagram"/></svg></span>Instagram</a>
-          <!-- odkaz na LinkedIn doplniť -->
-          <a class="ftr-social" href="#"><span class="social-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-linkedin"/></svg></span>LinkedIn</a>
-        </div>
-      </div>
-      <div class="bottom">
-        <span>© 2026 ISAT, s.r.o. Všetky práva vyhradené.</span>
-        <div><a href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a><a href="staznosti.html">Sťažnosti</a></div>
-      </div>
-    </div>
-  </footer>
+    <nav class="paticka-moduly" aria-labelledby="pat-moduly"><h2 id="pat-moduly">Moduly ISAT-Holding</h2><ul><li><a href="agrocont.html">AgroCont</a></li><li><a href="kataster-net.html">Kataster_NET</a></li><li><a href="podatelna-gsaa.html">Podateľňa GSAA</a></li><li><a href="mapy.html">MAPY</a></li><li><a href="sklad.html">Sklad</a></li><li><a href="ams.html">AMS</a></li><li><a href="dochadzka.html">Dochádzka</a></li><li><a href="vykazy-prac.html">Výkazy prác</a></li><li><a href="el-vaha.html">El.VÁHA</a></li><li><a href="info-spravca.html">Info-Správca</a></li><li><a href="spravca-az.html">Správca-AZ</a></li><li><a href="evidencia-zvierat.html">Evidencia zvierat</a></li><li><a href="obedy.html">Obedy</a></li><li><a href="moduly.html">Všetky moduly</a></li></ul></nav>
+    <nav aria-labelledby="pat-podpora"><h2 id="pat-podpora">Podpora</h2><ul>
+      <li><a href="vzdialena-podpora.html">Vzdialená podpora</a></li>
+      <li><a href="na-stiahnutie.html">Na stiahnutie</a></li>
+      <li><a href="skolenia-a-seminare.html">Školenia</a></li>
+      <li><a href="https://spravca.isatplus.sk/Login.aspx">Videonávody <span class="paticka-pozn">(pre klientov)</span></a></li>
+      <li><a href="https://spravca.isatplus.sk/Login.aspx">Klientská zóna</a></li>
+      <li><a href="kontakty.html">Kontakty</a></li>
+    </ul></nav>
+    <nav aria-labelledby="pat-spolocnost"><h2 id="pat-spolocnost">Spoločnosť</h2><ul>
+      <li><a href="o-nas.html">O nás</a></li>
+      <li><a href="sluzby.html">Služby</a></li>
+      <li><a href="cenova-ponuka.html">Žiadosť o cenovú ponuku</a></li>
+      <li><a href="staznosti.html">Sťažnosti</a></li>
+      <li><a href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a></li>
+    </ul></nav>
+    <div><h2>Sledujte nás</h2><ul class="socialne">
+      <li><a href="https://www.facebook.com/ISATsro" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-facebook"/></svg>Facebook</a></li>
+      <li><a href="https://www.instagram.com/isat_sro_nitra/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-instagram"/></svg>Instagram</a></li>
+      <li><a href="https://www.linkedin.com/company/108579113/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-linkedin"/></svg>LinkedIn</a></li>
+    </ul></div>
+  </div>
+  <div class="novinky">
+    <div><h2 class="novinky-nadpis">Odoberajte novinky</h2><p>Novinky, termíny školení a dôležité lehoty priamo do vašej e-mailovej schránky.</p></div>
+    <form class="novinky-formular" action="mailto:isat@isat.sk" method="post" enctype="text/plain" data-mailto="isat@isat.sk" data-predmet="Prihlásenie na odber noviniek" data-nadpis="Prihlásenie na odber noviniek" data-hlaska="Otvoril sa váš e-mailový program so žiadosťou o odber noviniek. Stačí ju odoslať.">
+      <label for="novinky-email">Váš e-mail</label>
+      <div class="novinky-riadok" data-cast=""><input id="novinky-email" name="E-mail" type="email" autocomplete="email" required placeholder="meno@podnik.sk"><button class="tlacidlo tlacidlo--hlavne" type="submit">Odoberať</button></div>
+      <label class="suhlas"><input type="checkbox" required data-suhlas><span>Súhlasím so <a href="ochrana-osobnych-udajov.html">spracúvaním osobných údajov</a>.</span></label>
+      <p class="stav-formulara" role="status"></p>
+    </form>
+  </div>
 </div>
+<div class="paticka-statne"><div class="obal">
+  <p>Úzko spolupracujeme so štátnymi orgánmi</p>
+  <ul><li><a href="https://www.uksup.sk/" target="_blank" rel="noopener"><img src="img/partneri/uksup.webp" alt="ÚKSÚP – Ústredný kontrolný a skúšobný ústav poľnohospodársky" width="260" height="64" loading="lazy"></a></li><li><a href="https://www.apa.sk/" target="_blank" rel="noopener"><img src="img/partneri/ppa.webp" alt="PPA – Pôdohospodárska platobná agentúra" width="402" height="153" loading="lazy"></a></li><li class="logo-biele-pozadie"><a href="https://www.nppc.sk/" target="_blank" rel="noopener"><img src="img/partneri/nppc.webp" alt="NPPC – Národné poľnohospodárske a potravinárske centrum" width="480" height="131" loading="lazy"></a></li><li><a href="https://www.sppk.sk/" target="_blank" rel="noopener"><img src="img/partneri/sppk.webp" alt="SPPK – Slovenská poľnohospodárska a potravinárska komora" width="100" height="67" loading="lazy"></a></li></ul>
+</div></div>
+<div class="obal">
+  <div class="paticka-spodok">
+    <p>© 2026 ISAT, s.r.o. Všetky práva vyhradené.</p>
+    <nav aria-label="Právne informácie"><a href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a><a href="staznosti.html">Sťažnosti</a></nav>
+  </div>
+</div></footer>
+<script src="js/isat.js" defer></script>
 </body>
 </html>

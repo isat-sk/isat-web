@@ -2,312 +2,172 @@
 <html lang="sk">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MAPY – mapový prehľad pozemkov, prác a počasia v systéme ISAT-Holding | ISAT-Holding</title>
 <meta name="description" content="Mapový prehľad pozemkov, prác a počasia v systéme ISAT-Holding. Modul systému ISAT-Holding.">
-<!-- Texty v [HRANATÝCH ZÁTVORKÁCH] treba doplniť. Hlavička a pätička sú rovnaké na všetkých stránkach – pri zmene upravte všetky. -->
+<meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;display=swap">
+<link rel="stylesheet" href="css/isat.css">
+<script>document.documentElement.className += ' js';</script>
 </head>
 <body>
-
-<div class="isat-web">
-
-  <!-- ===== HLAVIČKA ===== -->
-  <header class="hdr">
-    <div class="topbar">
-      <div class="wrap">
-        <a href="tel:+421911761114"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 114</a>
-        <a href="mailto:isat@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>isat@isat.sk</a>
-        <a href="vzdialena-podpora.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-headset"/></svg>Vzdialená podpora</a>
-        <ul class="lang" aria-label="Jazyk webu">
-          <li><span aria-current="true">SK<span class="sr"> – slovenčina</span></span></li>
-          <li><a href="#" hreflang="en" lang="en">EN<span class="sr"> – English version</span></a></li>
-        </ul>
+<a class="preskocit" href="#obsah">Preskočiť na obsah</a>
+<div class="pruh"><div class="obal">
+  <a href="tel:+421911761114"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg><span>+421 911 761 114</span></a>
+  <a href="mailto:isat@isat.sk" aria-label="E-mail isat@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg><span class="skryt-male">isat@isat.sk</span></a>
+  <a href="vzdialena-podpora.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-headset"/></svg><span>Vzdialená podpora</span></a>
+  <div class="jazyky jazyky--pruh" role="group" aria-label="Jazyk stránky"><span class="jazyk je-aktivny" aria-current="true">SK</span><span class="jazyk" lang="en" title="English version coming soon">EN<span class="sr"> – English version coming soon</span></span></div>
+</div></div>
+<header class="hlavicka"><div class="obal">
+  <a class="logo" href="index.html"><img src="img/isat-logo.svg" alt="ISAT – úvodná stránka" width="119" height="34"></a>
+  <button class="menu-prepinac" type="button" aria-expanded="false" aria-controls="navigacia"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-menu"/></svg><span>Menu</span></button>
+  <nav class="navigacia" id="navigacia" aria-label="Hlavné menu">
+    <details class="nav-drop je-aktivne">
+      <summary class="nav-odkaz">ISAT-Holding <svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-chev"/></svg></summary>
+      <div class="mega">
+        <div class="mega-stlpce">
+          <a class="mega-odkaz" href="agrocont.html"><b>AgroCont</b><span>Agronomická evidencia</span></a>
+          <a class="mega-odkaz" href="vykazy-prac.html"><b>Výkazy prác</b><span>Práca a mechanizácia</span></a>
+          <a class="mega-odkaz" href="kataster-net.html"><b>Kataster_NET</b><span>Pozemky a nájomné zmluvy</span></a>
+          <a class="mega-odkaz" href="podatelna-gsaa.html"><b>Podateľňa GSAA</b><span>Podklady k žiadosti o platby</span></a>
+          <a class="mega-odkaz" href="dochadzka.html"><b>Dochádzka</b><span>Evidencia pracovného času</span></a>
+          <a class="mega-odkaz" href="el-vaha.html"><b>El.VÁHA</b><span>Prenos z mostovej váhy</span></a>
+          <a class="mega-odkaz" href="mapy.html"><b>MAPY</b><span>Pozemky a práce na mape</span></a>
+          <a class="mega-odkaz" href="sklad.html"><b>Sklad</b><span>Zásoby a skladové pohyby</span></a>
+          <a class="mega-odkaz" href="ams.html"><b>AMS</b><span>Fotodokumentácia parciel</span></a>
+          <a class="mega-odkaz" href="info-spravca.html"><b>Info-Správca</b><span>Sledovanie termínov a udalostí</span></a>
+          <a class="mega-odkaz" href="spravca-az.html"><b>Správca-AZ</b><span>Záznamy z terénu v mobile</span></a>
+          <a class="mega-odkaz" href="evidencia-zvierat.html"><b>Evidencia zvierat</b><span>Stavy a pohyb zvierat</span></a>
+          <a class="mega-odkaz" href="obedy.html"><b>Obedy</b><span>Stravovanie zamestnancov</span></a>
+        </div>
+        <p class="mega-pata"><a class="odkaz" href="moduly.html">Všetky moduly <svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></p>
       </div>
+    </details>
+    <a class="nav-odkaz" href="sluzby.html">Služby</a>
+    <a class="nav-odkaz" href="skolenia-a-seminare.html">Školenia</a>
+    <a class="nav-odkaz" href="aktuality.html">Aktuality</a>
+    <a class="nav-odkaz" href="o-nas.html">O nás</a>
+    <a class="nav-odkaz" href="kontakty.html">Kontakty</a>
+    <a class="tlacidlo tlacidlo--hlavne nav-zona" href="https://spravca.isatplus.sk/Login.aspx"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-user"/></svg>Klientská zóna</a>
+    <div class="jazyky jazyky--menu" role="group" aria-label="Jazyk stránky"><span class="jazyk je-aktivny" aria-current="true">SK</span><span class="jazyk" lang="en" title="English version coming soon">EN<span class="sr"> – English version coming soon</span></span></div>
+  </nav>
+</div></header>
+<main id="obsah" class="obsah--uzsi">
+
+<section class="titul"><div class="obal">
+  <nav class="omrvinky" aria-label="Ste tu"><ol><li><a href="index.html">Úvod</a></li><li><a href="isat-holding.html">ISAT-Holding</a></li><li aria-current="page"><span class="omrvinky-bodka" aria-hidden="true"></span>MAPY</li></ol></nav>
+  <div class="titul-mriezka">
+    <div class="titul-text">
+      <span class="modul-ikona titul-ikona"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-map"/></svg></span><h1>MAPY</h1>
+      <p class="titul-podnadpis">Mapový prehľad pozemkov, prác a počasia v systéme ISAT-Holding</p>
+      
+      
     </div>
-    <div class="wrap">
-      <a class="logo" href="/" aria-label="ISAT – úvod">
-        <img src="img/isat-logo.svg" alt="ISAT" width="181" height="52">
-      </a>
+    
+  </div>
+</div></section>
 
-      <input type="checkbox" id="isat-menu" class="menu-toggle sr">
-      <label for="isat-menu" class="burger icon-btn" aria-label="Menu">
-        <svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-menu"/></svg>
-      </label>
+<section class="sekcia"><div class="obal uvod-modulu">
+  <div class="text-stlpec"><p class="lead">MAPY sú modul systému ISAT-Holding, ktorý zobrazuje obhospodarované pozemky, údaje z agronomickej evidencie a vykonané práce v interaktívnej mape. Agronóm si môže vyhľadať konkrétny pozemok a pozrieť si, čo sa na ňom pestuje, aké práce sa vykonali a aké sú v jeho lokalite poveternostné podmienky.</p><p>Súčasťou modulu je zobrazenie počasia a zrážok, ktoré pomáha pri plánovaní prác v teréne. Mapy sú dostupné na počítači aj v mobilnej aplikácii.</p></div>
+  <figure class="snimka galeria" data-galeria><div class="snimka-lista"><i></i><i></i><i></i>MAPY<span class="galeria-pocet" aria-live="polite">1 / 2</span></div><div class="galeria-pas" tabindex="0" aria-label="Galéria obrázkov MAPY"><div class="galeria-polozka"><img src="img/mapy-plodiny.webp" alt="Modul MAPY – parcely vyfarbené podľa plodín a panel s počasím" width="1440" height="772" loading="lazy"><p class="galeria-popis">Zobrazenie farieb plodín</p></div><div class="galeria-polozka"><img src="img/mapy-pocasie.webp" alt="Modul MAPY – radar zrážok a predpoveď počasia nad Slovenskom" width="1440" height="772" loading="lazy"><p class="galeria-popis">Zobrazenie teploty a zrážok</p></div></div><button class="galeria-tlacidlo galeria-tlacidlo--spat" type="button" aria-label="Predchádzajúci obrázok"><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button><button class="galeria-tlacidlo galeria-tlacidlo--dalej" type="button" aria-label="Ďalší obrázok"><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></figure>
+</div></section>
 
-      <ul class="nav" aria-label="Hlavné menu">
-        <li><a href="isat-holding.html">ISAT-Holding <svg class="ic chev" aria-hidden="true"><use href="img/ikony.svg#isat-i-chev"/></svg></a>
-          <div class="sub sub-wide">
-            <a href="agrocont.html">AgroCont <small>Agronomická evidencia</small></a>
-            <a href="spravca-az.html">Správca-AZ <small>Záznamy z terénu v mobile</small></a>
-            <a href="vykazy-prac.html">Výkazy prác <small>Práca a mechanizácia</small></a>
-            <a href="dochadzka.html">Dochádzka <small>Evidencia pracovného času</small></a>
-            <a href="mapy.html">MAPY <small>Pozemky a práce na mape</small></a>
-            <a href="sklad.html">Sklad <small>Zásoby a skladové pohyby</small></a>
-            <a href="el-vaha.html">El.VÁHA <small>Prenos z mostovej váhy</small></a>
-            <a href="podatelna-gsaa.html">Podateľňa GSAA <small>Podklady k žiadosti o platby</small></a>
-            <a href="kataster-net.html">Kataster_NET <small>Pozemky a nájomné zmluvy</small></a>
-            <a href="ams.html">AMS <small>Fotodokumentácia parciel</small></a>
-            <a href="evidencia-zvierat.html">Evidencia zvierat <small>Stavy a pohyb zvierat</small></a>
-            <a href="moduly.html">A ďalšie moduly <small>Info-Správca, Obedy, Emisie…</small></a>
-          </div>
-        </li>
-        <li><a href="sluzby.html">Služby</a></li>
-        <li><a href="skolenia-a-seminare.html">Školenia</a></li>
-        <li><a href="o-nas.html">O nás</a></li>
-        <li><a href="kontakty.html">Kontakt</a></li>
-        <li class="mob-only"><a href="https://spravca.isatplus.sk/Login.aspx">Klientská zóna</a></li>
-      </ul>
+<section class="sekcia sekcia--plocha" aria-labelledby="prinosy-nadpis"><div class="obal">
+  <div class="hlava-sekcie"><h2 class="nadpis" id="prinosy-nadpis">Pozemky, práce a počasie na jednom mieste</h2></div>
+  <ul class="prinosy"><li class="prinos"><h3><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-check"/></svg><span>Všetky pozemky na jednej mape</span></h3><p>Pôdne bloky a parcely podniku prehľadne, aj keď hospodárite na viacerých strediskách a v rôznych lokalitách. Spolu môžete zobraziť aj viac podnikov.</p></li><li class="prinos"><h3><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-check"/></svg><span>História pozemku priamo pri ploche</span></h3><p>Pestovanú plodinu a vykonané operácie z AgroContu vidíte pri pozemku, ktorého sa týkajú.</p></li><li class="prinos"><h3><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-check"/></svg><span>Počasie a zrážky pri plánovaní</span></h3><p>Lepšie určíte poradie prác po daždi aj vhodný termín na sejbu, ošetrenie či zber.</p></li><li class="prinos"><h3><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-check"/></svg><span>V kancelárii aj v teréne</span></h3><p>Na počítači celý podnik, v mobilnej aplikácii MAPY poloha a údaje konkrétnej parcely. Parcely si vyfarbíte podľa podnikov alebo podľa plodín – ako len chcete.</p></li></ul>
+</div></section>
+<section class="sekcia" aria-label="Funkcie modulu MAPY"><div class="obal funkcie-mriezka funkcie-mriezka--plna">
+  <div><div class="skupina-funkcii"><h2 class="nadpis nadpis--maly">Hlavné funkcie modulu MAPY</h2><div class="funkcie"><details class="funkcia"><summary><h3>Interaktívna mapa pôdnych blokov a parciel</h3><span class="funkcia-suhrn">Pôdne bloky a parcely podniku v jednej interaktívnej mape.</span><span class="funkcia-plus"><svg class="plus" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="funkcia-telo"><p>Modul zobrazuje pôdne bloky a parcely podniku v interaktívnej mape. Vyberiete si konkrétny pozemok, zorientujete sa v jeho polohe a zobrazíte údaje, ktoré sú k nemu evidované. Pomáha najmä pri hospodárení na viacerých strediskách alebo s pozemkami vo viacerých lokalitách.</p></div></details><details class="funkcia"><summary><h3>Prepojenie s agronomickou evidenciou AgroCont</h3><span class="funkcia-suhrn">Plodina a vykonané operácie z AgroContu priamo pri pozemku.</span><span class="funkcia-plus"><svg class="plus" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="funkcia-telo"><p>Pri pozemku zobrazíte pestovanú plodinu a zaevidované agrotechnické operácie, napríklad sejbu, hnojenie, ošetrenie porastu alebo zber. Agronóm sa pri kontrole záznamov orientuje podľa polohy pozemku a nadväzuje na jeho históriu hospodárenia.</p></div></details><details class="funkcia"><summary><h3>Zobrazenie počasia a zrážok</h3><span class="funkcia-suhrn">Zrážky a počasie v lokalite vašich pozemkov.</span><span class="funkcia-plus"><svg class="plus" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="funkcia-telo"><p>Počasie a údaje o zrážkach pre lokalitu pozemkov máte v tom istom prostredí, v ktorom sledujete pozemky a vykonané práce. Využijete ich napríklad pri určovaní poradia prác po daždi alebo pri výbere termínu na sejbu, aplikáciu prípravkov či zber.</p></div></details><details class="funkcia"><summary><h3>Prístup v kancelárii aj v teréne</h3><span class="funkcia-suhrn">Pozemky na počítači aj v mobilnej aplikácii MAPY.</span><span class="funkcia-plus"><svg class="plus" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="funkcia-telo"><p>Mapový prehľad je dostupný na počítači aj v mobilnej aplikácii MAPY. Na počítači pracujete s pozemkami celého podniku, v teréne si zobrazíte polohu konkrétnej parcely a údaje, ktoré sa k nej viažu.</p></div></details></div></div></div>
+</div></section>
+<section class="sekcia sekcia--plocha" aria-labelledby="prax-nadpis"><div class="obal">
+  <div class="hlava-sekcie"><h2 class="nadpis" id="prax-nadpis">Všetko o parcele priamo na mape</h2><p class="lead">Pri každej parcele vidíte záznamy z agronomickej evidencie aj ekonomické prehľady. Podľa potreby si v mape zobrazíte aj zrážky v lokalite pozemkov.</p></div>
+  <ul class="zoznam-praxe"><li><b>Záznamy z agroevidencie na parcelách.</b> Plodinu, sejbu, hnojenie, ošetrenia aj zber z AgroContu vidíte pri ploche, ktorej sa týkajú.</li><li><b>Obrobenosť pozemkov.</b> Na mape hneď vidíte, ktoré parcely sú už obrobené a kde práce ešte čakajú.</li><li><b>Materiál použitý na parcele.</b> Prehľad osív, hnojív a prípravkov, ktoré sa na konkrétnej ploche použili.</li><li><b>Ekonomické prehľady k plodinám a parcelám.</b> S verziou MAPY s ekonomikou porovnáte náklady a výsledky hospodárenia medzi parcelami aj plodinami.</li></ul>
+</div></section>
+<section class="sekcia sekcia--tesna" aria-labelledby="verzie-nadpis"><div class="obal">
+  <div class="hlava-sekcie"><h2 class="nadpis nadpis--maly" id="verzie-nadpis">Verzie modulu</h2></div>
+  <div class="verzie"><div class="verzia"><h3>MAPY</h3><p>Interaktívne zobrazenie pôdnych blokov a parciel, údaje z agronomickej evidencie, vykonané práce, počasie a zrážky. Obsahuje aj vrstvy svahovitosti, nárazníkových zón a ďalšie vrstvy podľa GSAA.</p></div><div class="verzia verzia--plus"><h3>MAPY s ekonomikou</h3><p>Funkcie základnej verzie doplnené o ekonomické analýzy a zobrazenie materiálových tokov a pracovných operácií. Agronóm, ekonóm aj vedenie majú spoločný podklad na porovnanie hospodárenia medzi pozemkami a vyhodnotenie nákladov podľa údajov v systéme.</p></div></div>
+</div></section>
+<section class="sekcia" aria-labelledby="dalsie-nadpis"><div class="obal">
+  <div class="prepojenia-blok">
+    <div class="hlava-sekcie"><h2 class="nadpis nadpis--maly" id="prepojenia-nadpis">Prepojenia v systéme ISAT-Holding</h2></div>
+    <ul class="prepojenia"><li><a class="prepojenie" href="agrocont.html"><span class="kruh kruh--maly"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-wheat"/></svg></span><span><b>AgroCont <svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></b>Plodina a vykonané operácie z AgroContu priamo pri pozemku.</span></a></li><li><a class="prepojenie" href="spravca-az.html"><span class="kruh kruh--maly"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mobile"/></svg></span><span><b>Správca-AZ <svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></b>Zobrazenie parciel a súvisiacich agronomických údajov v mobile pri využití modulu MAPY.</span></a></li></ul>
+  </div>
+  <div class="hlava-sekcie"><h2 class="nadpis nadpis--maly" id="dalsie-nadpis">Ďalšie moduly ISAT-Holding</h2><p class="lead">Moduly navzájom spolupracujú – raz zadané údaje využijete na viacerých miestach.</p></div>
+  <ul class="adresar"><li><a href="agrocont.html"><span><b>AgroCont</b><small>Agronomická evidencia</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="kataster-net.html"><span><b>Kataster_NET</b><small>Pozemky a nájomné zmluvy</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="podatelna-gsaa.html"><span><b>Podateľňa GSAA</b><small>Podklady k žiadosti o platby</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="sklad.html"><span><b>Sklad</b><small>Zásoby a skladové pohyby</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="ams.html"><span><b>AMS</b><small>Fotodokumentácia parciel</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="dochadzka.html"><span><b>Dochádzka</b><small>Evidencia pracovného času</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="vykazy-prac.html"><span><b>Výkazy prác</b><small>Práca a mechanizácia</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="el-vaha.html"><span><b>El.VÁHA</b><small>Prenos z mostovej váhy</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="info-spravca.html"><span><b>Info-Správca</b><small>Sledovanie termínov a udalostí</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="spravca-az.html"><span><b>Správca-AZ</b><small>Záznamy z terénu v mobile</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="evidencia-zvierat.html"><span><b>Evidencia zvierat</b><small>Stavy a pohyb zvierat</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="obedy.html"><span><b>Obedy</b><small>Stravovanie zamestnancov</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="cenova-ponuka.html?typ=prezentacia&amp;modul=emisie"><span><b>Emisie</b><small>Informácie na požiadanie</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="cenova-ponuka.html?typ=prezentacia&amp;modul=planovanie"><span><b>Plánovanie</b><small>Informácie na požiadanie</small></span><svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li></ul>
+  <div class="pod-adresarom"><a class="odkaz" href="cenova-ponuka.html?typ=prezentacia&amp;modul=mapy">Dohodnúť bezplatnú prezentáciu <svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div>
+</div></section>
 
-      <div class="hdr-right">
-        <a class="btn btn-primary" href="https://spravca.isatplus.sk/Login.aspx"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-user"/></svg>Klientská zóna</a>
-      </div>
+<section class="sekcia" aria-labelledby="vyzva-nadpis"><div class="obal"><div class="vyzva-panel">
+  <div>
+    <h2 class="nadpis" id="vyzva-nadpis">Neviete, aké moduly potrebujete?</h2>
+    <p class="lead">Ozvite sa nám a dohodneme si bezplatnú prezentáciu systému ISAT-Holding.</p>
+    <ul class="zoznam-fajok">
+      <li><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-check"/></svg>Poradíme, ktoré moduly sa pre váš podnik hodia</li>
+      <li><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-check"/></svg>Systém vám predstavíme bezplatne</li>
+      <li><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-check"/></svg>Pripravíme cenovú ponuku na mieru</li>
+    </ul>
+  </div>
+  <div class="vyzva-akcie">
+    <a class="tlacidlo tlacidlo--hlavne tlacidlo--velke" href="cenova-ponuka.html?modul=mapy">Žiadosť o cenovú ponuku <svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+    <a class="tlacidlo tlacidlo--vedlajsie tlacidlo--velke" href="cenova-ponuka.html?typ=prezentacia&amp;modul=mapy">Dohodnúť bezplatnú prezentáciu</a>
+    <ul class="kontakt-odkazy">
+      <li><a href="tel:+421911761114"><span class="kruh kruh--maly"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg></span><span><small>Zavolajte nám</small>+421 911 761 114</span></a></li>
+      <li><a href="mailto:isat@isat.sk"><span class="kruh kruh--maly"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg></span><span><small>Napíšte nám</small>isat@isat.sk</span></a></li>
+    </ul>
+  </div>
+</div></div></section>
+</main>
+<footer class="paticka"><div class="obal">
+  <div class="paticka-hlavna">
+    <div class="paticka-firma">
+      <a class="paticka-logo" href="index.html"><img src="img/isat-logo.svg" alt="ISAT – úvodná stránka" width="105" height="30" loading="lazy"></a>
+      <p><strong>ISAT, s.r.o.</strong><br>Radlinského 12, 949 01 Nitra<br><span class="cisla">IČO 35951265 · DIČ 2022047577<br>IČ DPH SK2022047577</span></p>
+      <p class="paticka-kontakt"><a href="tel:+421911761114">+421 911 761 114</a><br><a href="mailto:isat@isat.sk">isat@isat.sk</a></p>
     </div>
-  </header>
-
-  <main>
-    <section class="page-hero bez-fotky s-fotkou foto-mapy">
-      <div class="wrap">
-        <nav class="crumbs" aria-label="Kde sa nachádzate">
-          <ol>
-            <li><a href="/">Úvod</a></li>
-            <li><a href="isat-holding.html">ISAT-Holding</a></li>
-            <li><span aria-current="page">MAPY</span></li>
-          </ol>
-        </nav>
-        <div class="page-hero-in">
-          <div class="page-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-map"/></svg></div>
-          <div>
-            <div class="eyebrow">Modul systému ISAT-Holding</div>
-            <h1>MAPY</h1>
-            <p class="lead">Mapový prehľad pozemkov, prác a počasia v systéme ISAT-Holding</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec">
-      <div class="wrap">
-        <div class="text">
-          <p class="text-lead">MAPY sú modul systému ISAT-Holding, ktorý zobrazuje obhospodarované pozemky, údaje z agronomickej evidencie a vykonané práce v interaktívnej mape. Agronóm si môže vyhľadať konkrétny pozemok a pozrieť si, čo sa na ňom pestuje, aké práce sa vykonali a aké sú v jeho lokalite poveternostné podmienky.</p>
-          <p>Súčasťou modulu je zobrazenie počasia a zrážok, ktoré pomáha pri plánovaní prác v teréne. Mapy sú dostupné na počítači aj v mobilnej aplikácii.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec sec-soft vyhody-pas" aria-labelledby="vyhody-nadpis">
-      <div class="wrap">
-        <div class="eyebrow">Prečo MAPY</div>
-        <h2 id="vyhody-nadpis">Pozemky, práce a počasie na jednom mieste</h2>
-        <ul class="vyhody">
-          <li><span class="vyhoda-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-check"/></svg></span><div><b>Všetky pozemky na jednej mape</b><span>Pôdne bloky a parcely podniku prehľadne, aj keď hospodárite na viacerých strediskách a v rôznych lokalitách.</span></div></li>
-          <li><span class="vyhoda-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-check"/></svg></span><div><b>História pozemku priamo pri ploche</b><span>Pestovanú plodinu a vykonané operácie z AgroContu vidíte pri pozemku, ktorého sa týkajú.</span></div></li>
-          <li><span class="vyhoda-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-check"/></svg></span><div><b>Počasie a zrážky pri plánovaní</b><span>Lepšie určíte poradie prác po daždi aj vhodný termín na sejbu, ošetrenie či zber.</span></div></li>
-          <li><span class="vyhoda-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-check"/></svg></span><div><b>V kancelárii aj v teréne</b><span>Na počítači celý podnik, v mobilnej aplikácii MAPY poloha a údaje konkrétnej parcely.</span></div></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="sec" aria-labelledby="funkcie-nadpis">
-      <div class="wrap">
-        <h2 id="funkcie-nadpis" class="vyhody-h">Hlavné funkcie modulu MAPY</h2>
-        <ul class="services services-2">
-          <li class="svc">
-            <span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-map"/></svg></span>
-            <h3 class="svc-h">Interaktívna mapa pôdnych blokov a parciel</h3>
-            <p class="kratko">Pôdne bloky a parcely podniku v jednej interaktívnej mape.</p>
-            <details class="viac">
-              <summary><span class="viac-otv">Viac</span><span class="viac-zatv">Menej</span><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-chev"/></svg></summary>
-              <p>Modul zobrazuje pôdne bloky a parcely podniku v interaktívnej mape. Vyberiete si konkrétny pozemok, zorientujete sa v jeho polohe a zobrazíte údaje, ktoré sú k nemu evidované. Pomáha najmä pri hospodárení na viacerých strediskách alebo s pozemkami vo viacerých lokalitách.</p>
-            </details>
-          </li>
-          <li class="svc">
-            <span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-wheat"/></svg></span>
-            <h3 class="svc-h">Prepojenie s agronomickou evidenciou <a href="agrocont.html">AgroCont</a></h3>
-            <p class="kratko">Plodina a vykonané operácie z AgroContu priamo pri pozemku.</p>
-            <details class="viac">
-              <summary><span class="viac-otv">Viac</span><span class="viac-zatv">Menej</span><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-chev"/></svg></summary>
-              <p>Pri pozemku zobrazíte pestovanú plodinu a zaevidované agrotechnické operácie, napríklad sejbu, hnojenie, ošetrenie porastu alebo zber. Agronóm sa pri kontrole záznamov orientuje podľa polohy pozemku a nadväzuje na jeho históriu hospodárenia.</p>
-            </details>
-          </li>
-          <li class="svc">
-            <span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-cloud"/></svg></span>
-            <h3 class="svc-h">Zobrazenie počasia a zrážok</h3>
-            <p class="kratko">Zrážky a počasie v lokalite vašich pozemkov.</p>
-            <details class="viac">
-              <summary><span class="viac-otv">Viac</span><span class="viac-zatv">Menej</span><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-chev"/></svg></summary>
-              <p>Počasie a údaje o zrážkach pre lokalitu pozemkov máte v tom istom prostredí, v ktorom sledujete pozemky a vykonané práce. Využijete ich napríklad pri určovaní poradia prác po daždi alebo pri výbere termínu na sejbu, aplikáciu prípravkov či zber.</p>
-            </details>
-          </li>
-          <li class="svc">
-            <span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mobile"/></svg></span>
-            <h3 class="svc-h">Prístup v kancelárii aj v teréne</h3>
-            <p class="kratko">Pozemky na počítači aj v mobilnej aplikácii MAPY.</p>
-            <details class="viac">
-              <summary><span class="viac-otv">Viac</span><span class="viac-zatv">Menej</span><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-chev"/></svg></summary>
-              <p>Mapový prehľad je dostupný na počítači aj v mobilnej aplikácii MAPY. Na počítači pracujete s pozemkami celého podniku, v teréne si zobrazíte polohu konkrétnej parcely a údaje, ktoré sa k nej viažu.</p>
-            </details>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="sec prax-zelena prax-foto bez-fotky prax-tmavozelena foto-mapy" aria-labelledby="prax-nadpis">
-      <div class="wrap prax-in">
-        <div class="prax-uvod">
-          <div class="eyebrow">V praxi</div>
-          <h2 id="prax-nadpis">Všetko o parcele priamo na mape</h2>
-          <p class="lead">Pri každej parcele vidíte záznamy z agronomickej evidencie aj ekonomické prehľady. Podľa potreby si v mape zobrazíte aj zrážky v lokalite pozemkov.</p>
-        </div>
-        <ul class="prax-body">
-          <li><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-check"/></svg><span><b>Záznamy z agroevidencie na parcelách.</b> Plodinu, sejbu, hnojenie, ošetrenia aj zber z AgroContu vidíte pri ploche, ktorej sa týkajú.</span></li>
-          <li><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-check"/></svg><span><b>Obrobenosť pozemkov.</b> Na mape hneď vidíte, ktoré parcely sú už obrobené a kde práce ešte čakajú.</span></li>
-          <li><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-check"/></svg><span><b>Materiál použitý na parcele.</b> Prehľad osív, hnojív a prípravkov, ktoré sa na konkrétnej ploche použili.</span></li>
-          <li><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-check"/></svg><span><b>Ekonomické prehľady k plodinám a parcelám.</b> S verziou MAPY s ekonomikou porovnáte náklady a výsledky hospodárenia medzi parcelami aj plodinami.</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="sec" aria-labelledby="verzie-nadpis">
-      <div class="wrap">
-        <h2 id="verzie-nadpis" class="vyhody-h">Verzie modulu</h2>
-        <ul class="services services-2">
-          <li class="svc">
-            <span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-map"/></svg></span>
-            <h3 class="svc-h">MAPY</h3>
-            <p>Interaktívne zobrazenie pôdnych blokov a parciel, údaje z agronomickej evidencie, vykonané práce, počasie a zrážky.</p>
-          </li>
-          <li class="svc">
-            <span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-boxes"/></svg></span>
-            <h3 class="svc-h">MAPY s ekonomikou</h3>
-            <p>Funkcie základnej verzie doplnené o ekonomické analýzy a zobrazenie materiálových tokov a pracovných operácií. Agronóm, ekonóm aj vedenie majú spoločný podklad na porovnanie hospodárenia medzi pozemkami a vyhodnotenie nákladov podľa údajov v systéme.</p>
-          </li>
-        </ul>
-        <div class="ctas">
-          <a class="btn btn-primary" href="cenova-ponuka.html">Žiadosť o cenovú ponuku</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec sec-soft" aria-labelledby="dalsie-moduly-nadpis">
-      <div class="wrap">
-        <h2 id="dalsie-moduly-nadpis">Ďalšie moduly ISAT-Holding</h2>
-        <p class="lead">Moduly navzájom spolupracujú – raz zadané údaje využijete na viacerých miestach.</p>
-        <nav class="mod-grid" aria-label="Moduly systému ISAT-Holding">
-          <a class="mod" href="agrocont.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-wheat"/></svg><b>AgroCont</b><span>Agronomická evidencia</span></a>
-          <a class="mod" href="spravca-az.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mobile"/></svg><b>Správca-AZ</b><span>Záznamy z terénu v mobile</span></a>
-          <a class="mod" href="vykazy-prac.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-clip"/></svg><b>Výkazy prác</b><span>Práca a mechanizácia</span></a>
-          <a class="mod" href="dochadzka.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-users"/></svg><b>Dochádzka</b><span>Evidencia pracovného času</span></a>
-          <a class="mod" href="sklad.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-store"/></svg><b>Sklad</b><span>Zásoby a skladové pohyby</span></a>
-          <a class="mod" href="el-vaha.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-truck"/></svg><b>El.VÁHA</b><span>Prenos z mostovej váhy</span></a>
-          <a class="mod" href="podatelna-gsaa.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-doc"/></svg><b>Podateľňa GSAA</b><span>Podklady k žiadosti o platby</span></a>
-          <a class="mod" href="kataster-net.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-layers"/></svg><b>Kataster_NET</b><span>Pozemky a nájomné zmluvy</span></a>
-          <a class="mod" href="ams.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-camera"/></svg><b>AMS</b><span>Fotodokumentácia parciel</span></a>
-          <a class="mod" href="evidencia-zvierat.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-cow"/></svg><b>Evidencia zvierat</b><span>Stavy a pohyb zvierat</span></a>
-          <a class="mod mod-more" href="moduly.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-plus"/></svg><b>A ďalšie</b><span>Info-Správca, Obedy, Emisie…</span></a>
-        </nav>
-      </div>
-    </section>
-
-    <!-- ===== VÝZVA NA KONTAKT ===== -->
-    <section class="sec " id="kontakt" aria-labelledby="kontakt-nadpis">
-      <div class="wrap">
-        <div class="cta cta-big">
-          <div class="cta-main">
-            <div class="eyebrow">Bezplatná prezentácia</div>
-            <h2 id="kontakt-nadpis">Neviete, aké moduly potrebujete?</h2>
-            <p>Ozvite sa nám a dohodneme si bezplatnú prezentáciu systému ISAT-Holding.</p>
-            <ul class="cta-points">
-              <li><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-check"/></svg>Poradíme, ktoré moduly sa pre váš podnik hodia</li>
-              <li><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-check"/></svg>Systém vám predstavíme bezplatne</li>
-              <li><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-check"/></svg>Pripravíme cenovú ponuku na mieru</li>
-            </ul>
-          </div>
-          <div class="cta-card">
-            <a class="cta-line" href="tel:+421911761114"><span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg></span><span><small>Zavolajte nám</small><b>+421 911 761 114</b></span></a>
-            <a class="cta-line" href="mailto:isat@isat.sk"><span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg></span><span><small>Napíšte nám</small><b>isat@isat.sk</b></span></a>
-            <a class="btn btn-primary" href="cenova-ponuka.html">Žiadosť o cenovú ponuku <svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-arrow"/></svg></a>
-            <a class="cta-more" href="kontakty.html">Všetky kontakty <svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-arrow"/></svg></a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ===== PÄTIČKA ===== -->
-  <footer class="ftr">
-    <div class="wrap">
-      <div class="ftr-top">
-        <div class="ftr-brand">
-          <img src="img/isat-logo-claim-biele.svg" alt="ISAT – komplexné riešenie informačných systémov a agrotechnológií" width="420" height="69" loading="lazy">
-        </div>
-        <!-- formulár zatiaľ nikam neodosiela – treba ho napojiť na Mailchimp -->
-        <form class="newsletter" action="#" method="post">
-          <h2 class="ftr-h">Odoberajte novinky</h2>
-          <p>Novinky, termíny školení a dôležité lehoty priamo do vašej e-mailovej schránky.</p>
-          <label class="nl-label" for="nl-email">Váš e-mail</label>
-          <div class="nl-row">
-            <input type="email" id="nl-email" name="email" autocomplete="email" placeholder="meno@podnik.sk" required>
-            <button class="btn btn-white" type="submit">Prihlásiť sa</button>
-          </div>
-          <label class="nl-consent"><input type="checkbox" name="suhlas" required> <span>Súhlasím so <a href="ochrana-osobnych-udajov.html">spracúvaním osobných údajov</a>.</span></label>
-        </form>
-      </div>
-      <div class="grid">
-        <div>
-          <h2 class="ftr-h">ISAT, s.r.o.</h2>
-          <address>
-            Radlinského 12, 949 01 Nitra<br>
-            IČO: 35951265<br>
-            DIČ: 2022047577<br>
-            IČ DPH: SK2022047577
-          </address>
-          <a class="ftr-contact" href="tel:+421911761114"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 114</a>
-          <a class="ftr-contact" href="mailto:isat@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>isat@isat.sk</a>
-        </div>
-        <div>
-          <h2 class="ftr-h">Moduly ISAT-Holding</h2>
-          <div class="cols2">
-            <a href="agrocont.html">AgroCont</a>
-            <a href="spravca-az.html">Správca-AZ</a>
-            <a href="vykazy-prac.html">Výkazy prác</a>
-            <a href="dochadzka.html">Dochádzka</a>
-            <a href="mapy.html">MAPY</a>
-            <a href="sklad.html">Sklad</a>
-            <a href="el-vaha.html">El.VÁHA</a>
-            <a href="podatelna-gsaa.html">Podateľňa GSAA</a>
-            <a href="kataster-net.html">Kataster_NET</a>
-            <a href="ams.html">AMS</a>
-            <a href="evidencia-zvierat.html">Evidencia zvierat</a>
-            <a href="moduly.html">A ďalšie</a>
-          </div>
-        </div>
-        <div>
-          <h2 class="ftr-h">Podpora</h2>
-          <a href="vzdialena-podpora.html">Vzdialená podpora</a>
-          <a href="na-stiahnutie.html">Na stiahnutie</a>
-          <a href="skolenia-a-seminare.html">Školenia</a>
-          <a class="ftr-contact" href="https://spravca.isatplus.sk/Login.aspx"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-lock"/></svg>Videonávody <span class="ftr-note">(pre klientov)</span></a>
-          <a href="kontakty.html">Kontakt</a>
-        </div>
-        <div>
-          <h2 class="ftr-h">Sledujte nás</h2>
-          <a class="ftr-social" href="https://www.facebook.com/ISATsro" target="_blank" rel="noopener"><span class="social-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-facebook"/></svg></span>Facebook</a>
-          <a class="ftr-social" href="https://www.instagram.com/isat_sro_nitra/" target="_blank" rel="noopener"><span class="social-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-instagram"/></svg></span>Instagram</a>
-          <!-- odkaz na LinkedIn doplniť -->
-          <a class="ftr-social" href="#"><span class="social-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-linkedin"/></svg></span>LinkedIn</a>
-        </div>
-      </div>
-      <div class="bottom">
-        <span>© 2026 ISAT, s.r.o. Všetky práva vyhradené.</span>
-        <div><a href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a><a href="staznosti.html">Sťažnosti</a></div>
-      </div>
-    </div>
-  </footer>
+    <nav class="paticka-moduly" aria-labelledby="pat-moduly"><h2 id="pat-moduly">Moduly ISAT-Holding</h2><ul><li><a href="agrocont.html">AgroCont</a></li><li><a href="kataster-net.html">Kataster_NET</a></li><li><a href="podatelna-gsaa.html">Podateľňa GSAA</a></li><li><a href="mapy.html">MAPY</a></li><li><a href="sklad.html">Sklad</a></li><li><a href="ams.html">AMS</a></li><li><a href="dochadzka.html">Dochádzka</a></li><li><a href="vykazy-prac.html">Výkazy prác</a></li><li><a href="el-vaha.html">El.VÁHA</a></li><li><a href="info-spravca.html">Info-Správca</a></li><li><a href="spravca-az.html">Správca-AZ</a></li><li><a href="evidencia-zvierat.html">Evidencia zvierat</a></li><li><a href="obedy.html">Obedy</a></li><li><a href="moduly.html">Všetky moduly</a></li></ul></nav>
+    <nav aria-labelledby="pat-podpora"><h2 id="pat-podpora">Podpora</h2><ul>
+      <li><a href="vzdialena-podpora.html">Vzdialená podpora</a></li>
+      <li><a href="na-stiahnutie.html">Na stiahnutie</a></li>
+      <li><a href="skolenia-a-seminare.html">Školenia</a></li>
+      <li><a href="https://spravca.isatplus.sk/Login.aspx">Videonávody <span class="paticka-pozn">(pre klientov)</span></a></li>
+      <li><a href="https://spravca.isatplus.sk/Login.aspx">Klientská zóna</a></li>
+      <li><a href="kontakty.html">Kontakty</a></li>
+    </ul></nav>
+    <nav aria-labelledby="pat-spolocnost"><h2 id="pat-spolocnost">Spoločnosť</h2><ul>
+      <li><a href="o-nas.html">O nás</a></li>
+      <li><a href="sluzby.html">Služby</a></li>
+      <li><a href="cenova-ponuka.html">Žiadosť o cenovú ponuku</a></li>
+      <li><a href="staznosti.html">Sťažnosti</a></li>
+      <li><a href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a></li>
+    </ul></nav>
+    <div><h2>Sledujte nás</h2><ul class="socialne">
+      <li><a href="https://www.facebook.com/ISATsro" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-facebook"/></svg>Facebook</a></li>
+      <li><a href="https://www.instagram.com/isat_sro_nitra/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-instagram"/></svg>Instagram</a></li>
+      <li><a href="https://www.linkedin.com/company/108579113/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-linkedin"/></svg>LinkedIn</a></li>
+    </ul></div>
+  </div>
+  <div class="novinky">
+    <div><h2 class="novinky-nadpis">Odoberajte novinky</h2><p>Novinky, termíny školení a dôležité lehoty priamo do vašej e-mailovej schránky.</p></div>
+    <form class="novinky-formular" action="mailto:isat@isat.sk" method="post" enctype="text/plain" data-mailto="isat@isat.sk" data-predmet="Prihlásenie na odber noviniek" data-nadpis="Prihlásenie na odber noviniek" data-hlaska="Otvoril sa váš e-mailový program so žiadosťou o odber noviniek. Stačí ju odoslať.">
+      <label for="novinky-email">Váš e-mail</label>
+      <div class="novinky-riadok" data-cast=""><input id="novinky-email" name="E-mail" type="email" autocomplete="email" required placeholder="meno@podnik.sk"><button class="tlacidlo tlacidlo--hlavne" type="submit">Odoberať</button></div>
+      <label class="suhlas"><input type="checkbox" required data-suhlas><span>Súhlasím so <a href="ochrana-osobnych-udajov.html">spracúvaním osobných údajov</a>.</span></label>
+      <p class="stav-formulara" role="status"></p>
+    </form>
+  </div>
 </div>
+<div class="paticka-statne"><div class="obal">
+  <p>Úzko spolupracujeme so štátnymi orgánmi</p>
+  <ul><li><a href="https://www.uksup.sk/" target="_blank" rel="noopener"><img src="img/partneri/uksup.webp" alt="ÚKSÚP – Ústredný kontrolný a skúšobný ústav poľnohospodársky" width="260" height="64" loading="lazy"></a></li><li><a href="https://www.apa.sk/" target="_blank" rel="noopener"><img src="img/partneri/ppa.webp" alt="PPA – Pôdohospodárska platobná agentúra" width="402" height="153" loading="lazy"></a></li><li class="logo-biele-pozadie"><a href="https://www.nppc.sk/" target="_blank" rel="noopener"><img src="img/partneri/nppc.webp" alt="NPPC – Národné poľnohospodárske a potravinárske centrum" width="480" height="131" loading="lazy"></a></li><li><a href="https://www.sppk.sk/" target="_blank" rel="noopener"><img src="img/partneri/sppk.webp" alt="SPPK – Slovenská poľnohospodárska a potravinárska komora" width="100" height="67" loading="lazy"></a></li></ul>
+</div></div>
+<div class="obal">
+  <div class="paticka-spodok">
+    <p>© 2026 ISAT, s.r.o. Všetky práva vyhradené.</p>
+    <nav aria-label="Právne informácie"><a href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a><a href="staznosti.html">Sťažnosti</a></nav>
+  </div>
+</div></footer>
+<script src="js/isat.js" defer></script>
 </body>
 </html>
