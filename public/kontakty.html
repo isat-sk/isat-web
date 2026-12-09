@@ -2,275 +2,193 @@
 <html lang="sk">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kontakt | ISAT, s.r.o.</title>
 <meta name="description" content="Kontakty na spoločnosť ISAT, s.r.o., v Nitre – telefón, e-mail, adresa a kontakty na poradcov pre AgroCont, Kataster_NET, ISAT-Holding a ďalšie programy.">
-<!-- Texty v [HRANATÝCH ZÁTVORKÁCH] treba doplniť. Hlavička a pätička sú rovnaké na všetkých stránkach – pri zmene upravte všetky. -->
+<meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;display=swap">
+<link rel="stylesheet" href="css/isat.css">
+<script>document.documentElement.className += ' js';</script>
 </head>
 <body>
-
-<div class="isat-web">
-
-  <!-- ===== HLAVIČKA ===== -->
-  <header class="hdr">
-    <div class="topbar">
-      <div class="wrap">
-        <a href="tel:+421911761114"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 114</a>
-        <a href="mailto:isat@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>isat@isat.sk</a>
-        <a href="vzdialena-podpora.html"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-headset"/></svg>Vzdialená podpora</a>
-        <ul class="lang" aria-label="Jazyk webu">
-          <li><span aria-current="true">SK<span class="sr"> – slovenčina</span></span></li>
-          <li><a href="#" hreflang="en" lang="en">EN<span class="sr"> – English version</span></a></li>
-        </ul>
+<a class="preskocit" href="#obsah">Preskočiť na obsah</a>
+<div class="pruh"><div class="obal">
+  <a href="tel:+421911761114"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg><span>+421 911 761 114</span></a>
+  <a href="mailto:isat@isat.sk" aria-label="E-mail isat@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg><span class="skryt-male">isat@isat.sk</span></a>
+  <a href="vzdialena-podpora.html"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-headset"/></svg><span>Vzdialená podpora</span></a>
+  <div class="jazyky jazyky--pruh" role="group" aria-label="Jazyk stránky"><span class="jazyk je-aktivny" aria-current="true">SK</span><span class="jazyk" lang="en" title="English version coming soon">EN<span class="sr"> – English version coming soon</span></span></div>
+</div></div>
+<header class="hlavicka"><div class="obal">
+  <a class="logo" href="index.html"><img src="img/isat-logo.svg" alt="ISAT – úvodná stránka" width="119" height="34"></a>
+  <button class="menu-prepinac" type="button" aria-expanded="false" aria-controls="navigacia"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-menu"/></svg><span>Menu</span></button>
+  <nav class="navigacia" id="navigacia" aria-label="Hlavné menu">
+    <details class="nav-drop">
+      <summary class="nav-odkaz">ISAT-Holding <svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-chev"/></svg></summary>
+      <div class="mega">
+        <div class="mega-stlpce">
+          <a class="mega-odkaz" href="agrocont.html"><b>AgroCont</b><span>Agronomická evidencia</span></a>
+          <a class="mega-odkaz" href="vykazy-prac.html"><b>Výkazy prác</b><span>Práca a mechanizácia</span></a>
+          <a class="mega-odkaz" href="kataster-net.html"><b>Kataster_NET</b><span>Pozemky a nájomné zmluvy</span></a>
+          <a class="mega-odkaz" href="podatelna-gsaa.html"><b>Podateľňa GSAA</b><span>Podklady k žiadosti o platby</span></a>
+          <a class="mega-odkaz" href="dochadzka.html"><b>Dochádzka</b><span>Evidencia pracovného času</span></a>
+          <a class="mega-odkaz" href="el-vaha.html"><b>El.VÁHA</b><span>Prenos z mostovej váhy</span></a>
+          <a class="mega-odkaz" href="mapy.html"><b>MAPY</b><span>Pozemky a práce na mape</span></a>
+          <a class="mega-odkaz" href="sklad.html"><b>Sklad</b><span>Zásoby a skladové pohyby</span></a>
+          <a class="mega-odkaz" href="ams.html"><b>AMS</b><span>Fotodokumentácia parciel</span></a>
+          <a class="mega-odkaz" href="info-spravca.html"><b>Info-Správca</b><span>Sledovanie termínov a udalostí</span></a>
+          <a class="mega-odkaz" href="spravca-az.html"><b>Správca-AZ</b><span>Záznamy z terénu v mobile</span></a>
+          <a class="mega-odkaz" href="evidencia-zvierat.html"><b>Evidencia zvierat</b><span>Stavy a pohyb zvierat</span></a>
+          <a class="mega-odkaz" href="obedy.html"><b>Obedy</b><span>Stravovanie zamestnancov</span></a>
+        </div>
+        <p class="mega-pata"><a class="odkaz" href="moduly.html">Všetky moduly <svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></p>
       </div>
+    </details>
+    <a class="nav-odkaz" href="sluzby.html">Služby</a>
+    <a class="nav-odkaz" href="skolenia-a-seminare.html">Školenia</a>
+    <a class="nav-odkaz" href="aktuality.html">Aktuality</a>
+    <a class="nav-odkaz" href="o-nas.html">O nás</a>
+    <a class="nav-odkaz" href="kontakty.html" aria-current="page">Kontakty</a>
+    <a class="tlacidlo tlacidlo--hlavne nav-zona" href="https://spravca.isatplus.sk/Login.aspx"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-user"/></svg>Klientská zóna</a>
+    <div class="jazyky jazyky--menu" role="group" aria-label="Jazyk stránky"><span class="jazyk je-aktivny" aria-current="true">SK</span><span class="jazyk" lang="en" title="English version coming soon">EN<span class="sr"> – English version coming soon</span></span></div>
+  </nav>
+</div></header>
+<main id="obsah" class="obsah--uzsi">
+
+<section class="titul"><div class="obal">
+  <nav class="omrvinky" aria-label="Ste tu"><ol><li><a href="index.html">Úvod</a></li><li aria-current="page"><span class="omrvinky-bodka" aria-hidden="true"></span>Kontakty</li></ol></nav>
+  <div class="titul-mriezka">
+    <div class="titul-text">
+      <h1>Kontakty</h1>
+      <p class="titul-podnadpis">Potrebujete s niečím pomôcť? Ak máte akékoľvek otázky, sme tu pre vás.</p>
+      
+      
     </div>
-    <div class="wrap">
-      <a class="logo" href="/" aria-label="ISAT – úvod">
-        <img src="img/isat-logo.svg" alt="ISAT" width="181" height="52">
-      </a>
+    
+  </div>
+</div></section>
 
-      <input type="checkbox" id="isat-menu" class="menu-toggle sr">
-      <label for="isat-menu" class="burger icon-btn" aria-label="Menu">
-        <svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-menu"/></svg>
-      </label>
+<section class="sekcia sekcia--tesna"><div class="obal">
+  <ul class="rychly-kontakt">
+    <li><a href="tel:+421911761114"><span class="kruh"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg></span><span><small>Zavolajte nám</small><b>+421 911 761 114</b></span></a></li>
+    <li><a href="mailto:isat@isat.sk"><span class="kruh"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg></span><span><small>Napíšte e-mail</small><b>isat@isat.sk</b></span></a></li>
+    <li><a href="https://maps.app.goo.gl/kbef6vfV6pc5N4tx8" target="_blank" rel="noopener"><span class="kruh"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-map"/></svg></span><span><small>Navštívte nás</small><b>Radlinského 12, Nitra</b><small>949 01 Nitra</small></span></a></li>
+  </ul>
+</div></section>
 
-      <ul class="nav" aria-label="Hlavné menu">
-        <li><a href="isat-holding.html">ISAT-Holding <svg class="ic chev" aria-hidden="true"><use href="img/ikony.svg#isat-i-chev"/></svg></a>
-          <div class="sub sub-wide">
-            <a href="agrocont.html">AgroCont <small>Agronomická evidencia</small></a>
-            <a href="spravca-az.html">Správca-AZ <small>Záznamy z terénu v mobile</small></a>
-            <a href="vykazy-prac.html">Výkazy prác <small>Práca a mechanizácia</small></a>
-            <a href="dochadzka.html">Dochádzka <small>Evidencia pracovného času</small></a>
-            <a href="mapy.html">MAPY <small>Pozemky a práce na mape</small></a>
-            <a href="sklad.html">Sklad <small>Zásoby a skladové pohyby</small></a>
-            <a href="el-vaha.html">El.VÁHA <small>Prenos z mostovej váhy</small></a>
-            <a href="podatelna-gsaa.html">Podateľňa GSAA <small>Podklady k žiadosti o platby</small></a>
-            <a href="kataster-net.html">Kataster_NET <small>Pozemky a nájomné zmluvy</small></a>
-            <a href="ams.html">AMS <small>Fotodokumentácia parciel</small></a>
-            <a href="evidencia-zvierat.html">Evidencia zvierat <small>Stavy a pohyb zvierat</small></a>
-            <a href="moduly.html">A ďalšie moduly <small>Info-Správca, Obedy, Emisie…</small></a>
-          </div>
-        </li>
-        <li><a href="sluzby.html">Služby</a></li>
-        <li><a href="skolenia-a-seminare.html">Školenia</a></li>
-        <li><a href="o-nas.html">O nás</a></li>
-        <li><a href="kontakty.html">Kontakt</a></li>
-        <li class="mob-only"><a href="https://spravca.isatplus.sk/Login.aspx">Klientská zóna</a></li>
-      </ul>
-
-      <div class="hdr-right">
-        <a class="btn btn-primary" href="https://spravca.isatplus.sk/Login.aspx"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-user"/></svg>Klientská zóna</a>
+<section class="sekcia sekcia--plocha" id="napiste"><div class="obal formular-mriezka">
+  <div>
+    <h2 class="nadpis" id="napiste-nadpis">Napíšte nám</h2>
+    <form class="formular" action="mailto:isat@isat.sk" method="post" enctype="text/plain" data-mailto="isat@isat.sk" data-predmet="Správa z webu ISAT" data-predmet-pole="k-predmet" data-nadpis="Správa z webu ISAT" aria-labelledby="napiste-nadpis">
+      <div class="krok" data-cast="Kontaktné údaje"><div class="mriezka-poli">
+        <div class="pole"><label for="k-meno">Meno a priezvisko, titul <span class="povinne" aria-hidden="true">*</span></label><input id="k-meno" name="Meno a priezvisko, titul" type="text" required autocomplete="name"></div>
+        <div class="pole"><label for="k-email">E-mail <span class="povinne" aria-hidden="true">*</span></label><input id="k-email" name="E-mail" type="email" required autocomplete="email"></div>
+        <div class="pole"><label for="k-firma">Firma</label><input id="k-firma" name="Firma" type="text" autocomplete="organization"></div>
+        <div class="pole"><label for="k-telefon">Telefón</label><input id="k-telefon" name="Telefón" type="tel" autocomplete="tel"></div>
+      </div></div>
+      <div class="krok" data-cast="Správa"><div class="mriezka-poli">
+        <div class="pole cela"><label for="k-predmet">Predmet správy</label><select id="k-predmet" name="Predmet správy"><option value="">Vyberte predmet správy</option><option>Otázka k programu alebo modulu</option><option data-id="zlepsenie">Návrh riešenia alebo zlepšenia</option><option>Technický problém</option><option>Školenie</option><option>Fakturácia a zmluvy</option><option>Iné</option></select></div>
+        <div class="pole cela"><label for="k-sprava">Vaša správa <span class="povinne" aria-hidden="true">*</span></label><textarea id="k-sprava" name="Vaša správa" required></textarea></div>
+      </div></div>
+      <div class="odoslanie">
+        <label class="suhlas"><input type="checkbox" required data-suhlas><span>Súhlasím so <a href="ochrana-osobnych-udajov.html">spracúvaním osobných údajov</a>. <span class="povinne" aria-hidden="true">*</span></span></label>
+        <p>Polia označené <span class="povinne">*</span> sú povinné. Po kliknutí na tlačidlo sa otvorí váš e-mailový program s vyplnenou správou – stačí ju odoslať.</p>
+        <div><button class="tlacidlo tlacidlo--hlavne tlacidlo--velke" type="submit">Odoslať správu <svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></div>
+        <p class="stav-formulara" role="status"></p>
       </div>
+    </form>
+  </div>
+  <div class="bocny-panel">
+    <div>
+      <h2 class="nadpis nadpis--maly">Kde nás nájdete</h2>
+      <div class="mapa"><iframe src="https://www.openstreetmap.org/export/embed.html?bbox=18.0858%2C48.3098%2C18.0940%2C48.3140&amp;layer=mapnik&amp;marker=48.31188%2C18.08988" title="Mapa – ISAT, s.r.o., Radlinského 12, Nitra" loading="lazy"></iframe></div>
+      <p class="adresa">Radlinského 12, 1. poschodie<br>949 01 Nitra</p>
+      <a class="odkaz" href="https://maps.app.goo.gl/kbef6vfV6pc5N4tx8" target="_blank" rel="noopener">Otvoriť v Google Mapách <svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
     </div>
-  </header>
-
-  <main>
-    <section class="page-hero">
-      <div class="wrap">
-        <nav class="crumbs" aria-label="Kde sa nachádzate">
-          <ol>
-            <li><a href="/">Úvod</a></li>
-            <li><span aria-current="page">Kontakt</span></li>
-          </ol>
-        </nav>
-        <div class="page-hero-in">
-          <div>
-            <div class="eyebrow">ISAT, s.r.o.</div>
-            <h1>Kontakt</h1>
-            <p class="lead">Potrebujete s niečím pomôcť? Ak máte akékoľvek otázky, sme tu pre vás.</p>
-          </div>
-        </div>
-        <ul class="quick">
-          <li><a class="quick-card" href="tel:+421911761114"><span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg></span><span><small>Zavolajte nám</small><b>+421 911 761 114</b></span></a></li>
-          <li><a class="quick-card" href="mailto:isat@isat.sk"><span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg></span><span><small>Napíšte e-mail</small><b>isat@isat.sk</b></span></a></li>
-          <li><a class="quick-card" href="https://maps.app.goo.gl/kbef6vfV6pc5N4tx8" target="_blank" rel="noopener"><span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-map"/></svg></span><span><small>Navštívte nás</small><b>Radlinského 12, Nitra</b><em>1. poschodie, 949 01 Nitra</em></span></a></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="sec" aria-labelledby="napiste-nadpis">
-      <div class="wrap contact-grid">
-        <!-- formulár zatiaľ nikam neodosiela – treba ho napojiť na službu na spracovanie formulárov -->
-        <form class="contact-form" action="#" method="post">
-          <h2 id="napiste-nadpis">Napíšte nám</h2>
-          <div class="field-row">
-            <div class="field"><label for="k-meno">Meno a priezvisko, titul</label><input type="text" id="k-meno" name="meno" autocomplete="name"></div>
-            <div class="field"><label for="k-email">E-mail <span aria-hidden="true">*</span></label><input type="email" id="k-email" name="email" autocomplete="email" required></div>
-          </div>
-          <div class="field-row">
-            <div class="field"><label for="k-firma">Firma</label><input type="text" id="k-firma" name="firma" autocomplete="organization"></div>
-            <div class="field"><label for="k-tel">Telefón</label><input type="tel" id="k-tel" name="telefon" autocomplete="tel"></div>
-          </div>
-          <div class="field"><label for="k-predmet">Predmet správy</label><input type="text" id="k-predmet" name="predmet"></div>
-          <div class="field"><label for="k-sprava">Vaša správa <span aria-hidden="true">*</span></label><textarea id="k-sprava" name="sprava" rows="5" required></textarea></div>
-          <label class="consent"><input type="checkbox" name="suhlas" required> <span>Súhlasím so <a href="ochrana-osobnych-udajov.html">spracúvaním osobných údajov</a>. <span aria-hidden="true">*</span></span></label>
-          <p class="form-note">Polia označené * sú povinné.</p>
-          <button class="btn btn-white" type="submit">Odoslať správu <svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-arrow"/></svg></button>
-        </form>
-        <div class="contact-side">
-          <div class="side-card">
-            <div class="map">
-              <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=18.0858%2C48.3098%2C18.0940%2C48.3140&amp;layer=mapnik&amp;marker=48.31188%2C18.08988" title="Mapa – ISAT, s.r.o., Radlinského 12, Nitra" width="600" height="300" loading="lazy"></iframe>
-            </div>
-            <div class="side-body">
-              <h2 class="side-h">Kde nás nájdete</h2>
-              <p>Radlinského 12, 1. poschodie<br>949 01 Nitra</p>
-              <a class="more" href="https://maps.app.goo.gl/kbef6vfV6pc5N4tx8" target="_blank" rel="noopener">Otvoriť v Google Mapách <svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-arrow"/></svg></a>
-            </div>
-          </div>
-          <div class="side-card side-body support">
-            <h2 class="side-h"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-headset"/></svg>Technická podpora</h2>
-            <p>Používate naše programy a potrebujete pomôcť? Pripojíme sa k vášmu počítaču cez vzdialenú podporu.</p>
-            <div class="support-btns">
-              <a class="btn btn-primary" href="vzdialena-podpora.html">Vzdialená podpora</a>
-              <a class="btn btn-ghost" href="https://spravca.isatplus.sk/Login.aspx"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-user"/></svg>Klientská zóna</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec sec-soft" aria-labelledby="ludia-nadpis">
-      <div class="wrap people-wrap">
-        <h2 id="ludia-nadpis">Kontakty na poradcov</h2>
-        <!-- filter funguje bez JavaScriptu (CSS :has); pri novom hashtagu treba doplniť pravidlo do css/style.css -->
-        <fieldset class="filter">
-          <legend>Zobraziť podľa oblasti</legend>
-          <input type="radio" name="oblast" id="f-vsetci" checked><label for="f-vsetci">Všetci</label>
-          <input type="radio" name="oblast" id="f-agroevidencia"><label class="tag-agroevidencia" for="f-agroevidencia">#agroevidencia</label>
-          <input type="radio" name="oblast" id="f-kataster"><label class="tag-kataster" for="f-kataster">#kataster</label>
-          <input type="radio" name="oblast" id="f-programovanie"><label class="tag-programovanie" for="f-programovanie">#programovanie</label>
-          <input type="radio" name="oblast" id="f-vykazy"><label class="tag-vykazy" for="f-vykazy">#výkazy</label>
-          <input type="radio" name="oblast" id="f-dochadzka"><label class="tag-dochadzka" for="f-dochadzka">#dochádzka</label>
-        </fieldset>
-        <div class="people-group">
-        <h3 class="people-h">Centrála spoločnosti ISAT, s.r.o.</h3>
-        <ul class="people">
-          <li class="person t-ceo t-programovanie t-dochadzka tag-ceo"><div class="person-top"><span class="avatar" aria-hidden="true">AU</span><div><b>Ing. Andrej Urbanovič, PhD.</b><span class="tagy"><span class="tag tag-ceo">#CEO</span><span class="tag tag-programovanie">#programovanie</span><span class="tag tag-dochadzka">#dochádzka</span></span></div></div><p class="role">Konateľ spoločnosti ISAT, s.r.o., a hlavný architekt softvéru ISAT-Holding</p><div class="person-links"><a href="tel:+421911761114"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 114</a><a href="mailto:isat@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>isat@isat.sk</a></div></li>
-          <li class="person t-coo t-vykazy tag-coo"><div class="person-top"><span class="avatar" aria-hidden="true">ŽB</span><div><b>Ing. Žofia Ballonová, MBA</b><span class="tagy"><span class="tag tag-coo">#COO</span><span class="tag tag-vykazy">#výkazy</span></span></div></div><p class="role">Manažérka prevádzky a fakturácie</p><div class="person-links"><a href="tel:+421911761127"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 127</a><a href="mailto:ballonova@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>ballonova@isat.sk</a></div></li>
-          <li class="person t-agroevidencia tag-agroevidencia"><div class="person-top"><span class="avatar" aria-hidden="true">JM</span><div><b>Ing. Jozef Mikla</b><span class="tagy"><span class="tag tag-agroevidencia">#agroevidencia</span></span></div></div><p class="role">Hlavný odborný a systémový poradca – modul AgroCont</p><div class="person-links"><a href="tel:+421911761117"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 117</a><a href="mailto:mikla@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>mikla@isat.sk</a></div></li>
-          <li class="person t-programovanie t-vykazy tag-programovanie"><div class="person-top"><span class="avatar" aria-hidden="true">MM</span><div><b>Ing. Miroslav Mráz, PhD.</b><span class="tagy"><span class="tag tag-programovanie">#programovanie</span><span class="tag tag-vykazy">#výkazy</span></span></div></div><p class="role">Programátor, hlavný poradca pre dotácie</p><div class="person-links"><a href="tel:+421911761128"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 128</a><a href="mailto:mraz@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>mraz@isat.sk</a></div></li>
-          <li class="person t-kataster tag-kataster"><div class="person-top"><span class="avatar" aria-hidden="true">AŠ</span><div><b>PhDr. Anna Šimončíková</b><span class="tagy"><span class="tag tag-kataster">#kataster</span></span></div></div><p class="role">Odborná poradkyňa pre Kataster_NET a nájomné zmluvy</p><div class="person-links"><a href="tel:+421908799464"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 908 799 464</a><a href="mailto:simoncikova@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>simoncikova@isat.sk</a></div></li>
-          <li class="person t-kataster tag-kataster"><div class="person-top"><span class="avatar" aria-hidden="true">JJ</span><div><b>Ing. Jozef Janáč</b><span class="tagy"><span class="tag tag-kataster">#kataster</span></span></div></div><p class="role">Odborný a systémový poradca pre Kataster_NET a nájomné zmluvy</p><div class="person-links"><a href="tel:+421911761115"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 115</a><a href="mailto:janac@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>janac@isat.sk</a></div></li>
-          <li class="person t-agroevidencia tag-agroevidencia"><div class="person-top"><span class="avatar" aria-hidden="true">VR</span><div><b>Vladimír Rokyta</b><span class="tagy"><span class="tag tag-agroevidencia">#agroevidencia</span></span></div></div><p class="role">Odborný a systémový poradca pre AgroCont a ISAT-Holding</p><div class="person-links"><a href="tel:+421911761144"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 144</a><a href="mailto:rokyta@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>rokyta@isat.sk</a></div></li>
-          <li class="person t-agroevidencia tag-agroevidencia"><div class="person-top"><span class="avatar" aria-hidden="true">LB</span><div><b>Ing. Lucia Blahová</b><span class="tagy"><span class="tag tag-agroevidencia">#agroevidencia</span></span></div></div><p class="role">Odborná a systémová poradkyňa pre AgroCont a evidenciu pastvy</p><div class="person-links"><a href="tel:+421911761116"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 116</a><a href="mailto:blahova@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>blahova@isat.sk</a></div></li>
-          <li class="person t-agroevidencia tag-agroevidencia"><div class="person-top"><span class="avatar" aria-hidden="true">BR</span><div><b>Mgr. Barbora Rokytová (Bačová)</b><span class="tagy"><span class="tag tag-agroevidencia">#agroevidencia</span></span></div></div><p class="role">Odborná a systémová poradkyňa pre AgroCont a evidenciu pastvy</p><div class="person-links"><a href="tel:+421911761118"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 118</a><a href="mailto:rokytova@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>rokytova@isat.sk</a></div></li>
-          <li class="person t-agroevidencia tag-agroevidencia"><div class="person-top"><span class="avatar" aria-hidden="true">TN</span><div><b>Mgr. Tomáš Németh</b><span class="tagy"><span class="tag tag-agroevidencia">#agroevidencia</span></span></div></div><p class="role">Odborný poradca pre ISAT-Holding a Kataster_NET, východné Slovensko</p><div class="person-links"><a href="tel:+421911761153"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 153</a><a href="mailto:nemeth@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>nemeth@isat.sk</a></div></li>
-          <li class="person t-agroevidencia tag-agroevidencia"><div class="person-top"><span class="avatar" aria-hidden="true">AS</span><div><b>Ing. Andrea Sekeráková (Nyitraiová)</b><span class="tagy"><span class="tag tag-agroevidencia">#agroevidencia</span></span></div></div><p class="role">Odborná a systémová poradkyňa pre AgroCont a evidenciu pastvy pre východné Slovensko</p><div class="person-links"><a href="tel:+421911761143"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 143</a><a href="mailto:nyitraiova@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>nyitraiova@isat.sk</a></div></li>
-          <li class="person t-agroevidencia tag-agroevidencia"><div class="person-top"><span class="avatar" aria-hidden="true">MU</span><div><b>Bc. Martina Urbanovičová</b><span class="tagy"><span class="tag tag-agroevidencia">#agroevidencia</span></span></div></div><p class="role">Administratíva, spracovanie dokumentácie pre rastlinnú výrobu</p><div class="person-links"><a href="tel:+421910611922"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 910 611 922</a><a href="mailto:urbanovicova@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>urbanovicova@isat.sk</a></div></li>
-          <li class="person t-programovanie tag-programovanie"><div class="person-top"><span class="avatar" aria-hidden="true">DK</span><div><b>Ing. Daniel Kiss</b><span class="tagy"><span class="tag tag-programovanie">#programovanie</span></span></div></div><p class="role">Programátor WEB-Správca</p><div class="person-links"><a href="tel:+421908761127"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 908 761 127</a><a href="mailto:kiss@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>kiss@isat.sk</a></div></li>
-        </ul>
-        </div>
-        <div class="people-group">
-        <h3 class="people-h">ISAT+ s.r.o.</h3>
-        <ul class="people">
-          <li class="person"><div class="person-top"><span class="avatar" aria-hidden="true">MT</span><div><b>Maroš Tkáč</b></div></div><p class="role">Konateľ spoločností ISAT+ s.r.o. a TM-Servis, hlavný vývojový projektant systémov Kataster_NET, GPS Kataster a ISAT-Podateľňa</p><div class="person-links"><a href="tel:+421905325749"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 905 325 749</a><a href="mailto:tmservis@tmservis.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>tmservis@tmservis.sk</a></div></li>
-          <li class="person"><div class="person-top"><span class="avatar" aria-hidden="true">DT</span><div><b>David Tkáč</b></div></div><p class="role">Technický administrátor a poradca pre Kataster_NET a nájomné zmluvy</p><div class="person-links"><a href="tel:+421940838563"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 940 838 563</a><a href="mailto:podpora@tmservis.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>podpora@tmservis.sk</a></div></li>
-        </ul>
-        </div>
-        <div class="people-group">
-        <h3 class="people-h">Externí poradcovia</h3>
-        <ul class="people">
-          <li class="person"><div class="person-top"><span class="avatar" aria-hidden="true">AP</span><div><b>Mgr. Anton Polák, MBA</b></div></div><p class="role">Odborný a systémový poradca pre Kataster_NET a nájomné zmluvy</p><div class="person-links"><a href="tel:+421905908546"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 905 908 546</a><a href="mailto:polak@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>polak@isat.sk</a></div></li>
-          <li class="person"><div class="person-top"><span class="avatar" aria-hidden="true">GP</span><div><b>Gábor Pónya</b></div></div><p class="role">Odborný poradca pre Kataster_NET a nájomné zmluvy</p><div class="person-links"><a href="tel:+421903135723"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 903 135 723</a><a href="mailto:ponya@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>ponya@isat.sk</a></div></li>
-          <li class="person"><div class="person-top"><span class="avatar" aria-hidden="true">MT</span><div><b>Martin Tureček</b></div></div><p class="role">Programátor analytik modulu El.VÁHA</p><div class="person-links"><a href="tel:+421905625497"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 905 625 497</a><a href="mailto:turecek@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>turecek@isat.sk</a></div></li>
-        </ul>
-        </div>
-        <div class="people-group">
-        <h3 class="people-h">Právne poradenstvo</h3>
-        <ul class="people">
-          <li class="person"><div class="person-top"><span class="avatar" aria-hidden="true">BŠ</span><div><b>JUDr. Boris Štanglovič</b></div></div><p class="role">Právne poradenstvo</p><div class="person-links"><a href="tel:+421917789944"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 917 789 944</a><a href="mailto:judrstanglovic.ml@gmail.com"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>judrstanglovic.ml@gmail.com</a></div></li>
-        </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec" aria-labelledby="firmy-nadpis">
-      <div class="wrap">
-        <h2 id="firmy-nadpis">Fakturačné údaje</h2>
-        <ul class="companies">
-          <li><div class="co-h"><span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-doc"/></svg></span><h3>ISAT, s.r.o.</h3></div><dl><dt>Sídlo</dt><dd>Radlinského 12, 949 01 Nitra</dd><dt>IČO</dt><dd>35951265</dd><dt>DIČ</dt><dd>2022047577</dd><dt>IČ DPH</dt><dd>SK2022047577</dd><dt>Zápis</dt><dd>Obchodný register Okresného súdu Nitra, oddiel Sro, vložka č. 17012/N</dd><dt>Konateľ</dt><dd>Ing. Andrej Urbanovič, PhD.</dd></dl></li>
-          <li><div class="co-h"><span class="quick-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-doc"/></svg></span><h3>ISAT+ s.r.o.</h3></div><dl><dt>Sídlo</dt><dd>Radlinského 12, 949 01 Nitra</dd><dt>IČO</dt><dd>46644105</dd><dt>DIČ</dt><dd>2023510896</dd><dt>IČ DPH</dt><dd>SK2023510896</dd><dt>Zápis</dt><dd>Obchodný register Okresného súdu Nitra, oddiel Sro, vložka č. 31480/N</dd><dt>Konatelia</dt><dd>Ing. Andrej Urbanovič, PhD., Maroš Tkáč</dd></dl></li>
-        </ul>
-      </div>
-    </section>
-  </main>
-
-  <!-- ===== PÄTIČKA ===== -->
-  <footer class="ftr">
-    <div class="wrap">
-      <div class="ftr-top">
-        <div class="ftr-brand">
-          <img src="img/isat-logo-claim-biele.svg" alt="ISAT – komplexné riešenie informačných systémov a agrotechnológií" width="420" height="69" loading="lazy">
-        </div>
-        <!-- formulár zatiaľ nikam neodosiela – treba ho napojiť na Mailchimp -->
-        <form class="newsletter" action="#" method="post">
-          <h2 class="ftr-h">Odoberajte novinky</h2>
-          <p>Novinky, termíny školení a dôležité lehoty priamo do vašej e-mailovej schránky.</p>
-          <label class="nl-label" for="nl-email">Váš e-mail</label>
-          <div class="nl-row">
-            <input type="email" id="nl-email" name="email" autocomplete="email" placeholder="meno@podnik.sk" required>
-            <button class="btn btn-white" type="submit">Prihlásiť sa</button>
-          </div>
-          <label class="nl-consent"><input type="checkbox" name="suhlas" required> <span>Súhlasím so <a href="ochrana-osobnych-udajov.html">spracúvaním osobných údajov</a>.</span></label>
-        </form>
-      </div>
-      <div class="grid">
-        <div>
-          <h2 class="ftr-h">ISAT, s.r.o.</h2>
-          <address>
-            Radlinského 12, 949 01 Nitra<br>
-            IČO: 35951265<br>
-            DIČ: 2022047577<br>
-            IČ DPH: SK2022047577
-          </address>
-          <a class="ftr-contact" href="tel:+421911761114"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 114</a>
-          <a class="ftr-contact" href="mailto:isat@isat.sk"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-mail"/></svg>isat@isat.sk</a>
-        </div>
-        <div>
-          <h2 class="ftr-h">Moduly ISAT-Holding</h2>
-          <div class="cols2">
-            <a href="agrocont.html">AgroCont</a>
-            <a href="spravca-az.html">Správca-AZ</a>
-            <a href="vykazy-prac.html">Výkazy prác</a>
-            <a href="dochadzka.html">Dochádzka</a>
-            <a href="mapy.html">MAPY</a>
-            <a href="sklad.html">Sklad</a>
-            <a href="el-vaha.html">El.VÁHA</a>
-            <a href="podatelna-gsaa.html">Podateľňa GSAA</a>
-            <a href="kataster-net.html">Kataster_NET</a>
-            <a href="ams.html">AMS</a>
-            <a href="evidencia-zvierat.html">Evidencia zvierat</a>
-            <a href="moduly.html">A ďalšie</a>
-          </div>
-        </div>
-        <div>
-          <h2 class="ftr-h">Podpora</h2>
-          <a href="vzdialena-podpora.html">Vzdialená podpora</a>
-          <a href="na-stiahnutie.html">Na stiahnutie</a>
-          <a href="skolenia-a-seminare.html">Školenia</a>
-          <a class="ftr-contact" href="https://spravca.isatplus.sk/Login.aspx"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-lock"/></svg>Videonávody <span class="ftr-note">(pre klientov)</span></a>
-          <a href="kontakty.html">Kontakt</a>
-        </div>
-        <div>
-          <h2 class="ftr-h">Sledujte nás</h2>
-          <a class="ftr-social" href="https://www.facebook.com/ISATsro" target="_blank" rel="noopener"><span class="social-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-facebook"/></svg></span>Facebook</a>
-          <a class="ftr-social" href="https://www.instagram.com/isat_sro_nitra/" target="_blank" rel="noopener"><span class="social-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-instagram"/></svg></span>Instagram</a>
-          <!-- odkaz na LinkedIn doplniť -->
-          <a class="ftr-social" href="#"><span class="social-ic"><svg class="ic" aria-hidden="true"><use href="img/ikony.svg#isat-i-linkedin"/></svg></span>LinkedIn</a>
-        </div>
-      </div>
-      <div class="bottom">
-        <span>© 2026 ISAT, s.r.o. Všetky práva vyhradené.</span>
-        <div><a href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a><a href="staznosti.html">Sťažnosti</a></div>
-      </div>
+    <div class="panel panel--tmavy">
+      <h2>Technická podpora</h2>
+      <p>Používate naše programy a potrebujete pomôcť? Pripojíme sa k vášmu počítaču cez vzdialenú podporu.</p>
+      <div class="akcie"><a class="tlacidlo tlacidlo--hlavne" href="vzdialena-podpora.html">Vzdialená podpora <svg class="sip" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a class="tlacidlo tlacidlo--hlavne" href="https://spravca.isatplus.sk/Login.aspx">Klientská zóna</a></div>
     </div>
-  </footer>
+  </div>
+</div></section>
+
+<section class="sekcia" aria-labelledby="poradcovia-nadpis"><div class="obal">
+  <div class="hlava-sekcie"><h2 class="nadpis" id="poradcovia-nadpis">Kontakty na poradcov</h2></div>
+  <div class="filter" role="group" aria-label="Zobraziť podľa oblasti" hidden><button type="button" data-oblast="vsetci" aria-pressed="true">Všetci</button><button type="button" data-oblast="vedenie" aria-pressed="false">Vedenie a fakturácia</button><button type="button" data-oblast="agronomicka" aria-pressed="false">Agronomická evidencia</button><button type="button" data-oblast="kataster" aria-pressed="false">Kataster</button><button type="button" data-oblast="vykazy" aria-pressed="false">Výkazy prác</button><button type="button" data-oblast="dochadzka" aria-pressed="false">Dochádzka</button><button type="button" data-oblast="dotacie" aria-pressed="false">Dotácie</button><button type="button" data-oblast="pastva" aria-pressed="false">Evidencia pastvy</button><button type="button" data-oblast="zvierata" aria-pressed="false">Evidencia zvierat</button><button type="button" data-oblast="vaha" aria-pressed="false">Váha</button><button type="button" data-oblast="doplnkove" aria-pressed="false">Doplnkové moduly</button><button type="button" data-oblast="dokumentacia" aria-pressed="false">Spracovanie dokumentácie</button><button type="button" data-oblast="pravo" aria-pressed="false">Právne poradenstvo</button><button type="button" data-oblast="programovanie" aria-pressed="false">Programovanie</button></div>
+  <p class="filter-pocet" role="status"></p>
+  <div class="skupina-osob"><h3>Centrála spoločnosti ISAT, s.r.o.</h3><ul class="osoby"><li class="osoba" data-oblasti="vedenie programovanie dochadzka vykazy"><span class="inicialy" aria-hidden="true">AU</span><div><h4>Ing. Andrej Urbanovič, PhD.</h4><p>Konateľ spoločnosti ISAT, s.r.o., a hlavný architekt softvéru ISAT-Holding</p><p class="osoba-kontakt"><a href="tel:+421911761114"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 114</a><a href="mailto:isat@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>isat@isat.sk</a></p></div></li><li class="osoba" data-oblasti="vedenie zvierata dochadzka vykazy"><span class="inicialy" aria-hidden="true">ŽB</span><div><h4>Ing. Žofia Ballonová, MBA</h4><p>Manažérka prevádzky a fakturácie</p><p class="osoba-kontakt"><a href="tel:+421911761127"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 127</a><a href="mailto:ballonova@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>ballonova@isat.sk</a></p></div></li><li class="osoba" data-oblasti="agronomicka dochadzka vykazy"><span class="inicialy" aria-hidden="true">JM</span><div><h4>Ing. Jozef Mikla</h4><p>Hlavný odborný a systémový poradca pre agronomickú evidenciu – moduly AgroCont, Výkazy prác, Dochádzka</p><p class="osoba-kontakt"><a href="tel:+421911761117"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 117</a><a href="mailto:mikla@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>mikla@isat.sk</a></p></div></li><li class="osoba" data-oblasti="vykazy dochadzka programovanie dotacie"><span class="inicialy" aria-hidden="true">MM</span><div><h4>Ing. Miroslav Mráz, PhD.</h4><p>Programátor, hlavný poradca pre dotácie</p><p class="osoba-kontakt"><a href="tel:+421911761128"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 128</a><a href="mailto:mraz@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>mraz@isat.sk</a></p></div></li><li class="osoba" data-oblasti="kataster"><span class="inicialy" aria-hidden="true">AŠ</span><div><h4>PhDr. Anna Šimončíková</h4><p>Hlavná odborná a systémová poradkyňa pre kataster a nájomné zmluvy – modul Kataster_NET</p><p class="osoba-kontakt"><a href="tel:+421908799464"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 908 799 464</a><a href="mailto:simoncikova@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>simoncikova@isat.sk</a></p></div></li><li class="osoba" data-oblasti="kataster"><span class="inicialy" aria-hidden="true">JJ</span><div><h4>Ing. Jozef Janáč</h4><p>Odborný a systémový poradca pre kataster a nájomné zmluvy – modul Kataster_NET</p><p class="osoba-kontakt"><a href="tel:+421911761115"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 115</a><a href="mailto:janac@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>janac@isat.sk</a></p></div></li><li class="osoba" data-oblasti="agronomicka vykazy"><span class="inicialy" aria-hidden="true">VR</span><div><h4>Vladimír Rokyta</h4><p>Odborný a systémový poradca pre agroevidenciu – moduly AgroCont, Výkazy prác (východné Slovensko)</p><p class="osoba-kontakt"><a href="tel:+421911761144"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 144</a><a href="mailto:rokyta@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>rokyta@isat.sk</a></p></div></li><li class="osoba" data-oblasti="pastva agronomicka"><span class="inicialy" aria-hidden="true">LB</span><div><h4>Ing. Lucia Blahová</h4><p>Odborná a systémová poradkyňa pre agroevidenciu a evidenciu pastvy – modul AgroCont</p><p class="osoba-kontakt"><a href="tel:+421911761116"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 116</a><a href="mailto:blahova@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>blahova@isat.sk</a></p></div></li><li class="osoba" data-oblasti="agronomicka pastva"><span class="inicialy" aria-hidden="true">BR</span><div><h4>Mgr. Barbora Rokytová (Bačová)</h4><p>Odborná a systémová poradkyňa pre agroevidenciu a evidenciu pastvy – modul AgroCont (východné Slovensko)</p><p class="osoba-kontakt"><a href="tel:+421911761118"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 118</a><a href="mailto:rokytova@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>rokytova@isat.sk</a></p></div></li><li class="osoba" data-oblasti="agronomicka vykazy dochadzka"><span class="inicialy" aria-hidden="true">TN</span><div><h4>Mgr. Tomáš Németh</h4><p>Odborný a systémový poradca pre agroevidenciu – moduly AgroCont, Výkazy prác (východné Slovensko)</p><p class="osoba-kontakt"><a href="tel:+421911761153"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 153</a><a href="mailto:nemeth@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>nemeth@isat.sk</a></p></div></li><li class="osoba" data-oblasti="pastva agronomicka"><span class="inicialy" aria-hidden="true">AS</span><div><h4>Ing. Andrea Sekeráková (Nyitraiová)</h4><p>Odborná a systémová poradkyňa pre agroevidenciu a evidenciu pastvy – modul AgroCont (východné Slovensko)</p><p class="osoba-kontakt"><a href="tel:+421911761143"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 911 761 143</a><a href="mailto:nyitraiova@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>nyitraiova@isat.sk</a></p></div></li><li class="osoba" data-oblasti="dokumentacia"><span class="inicialy" aria-hidden="true">MU</span><div><h4>Bc. Martina Urbanovičová</h4><p>Administratíva, spracovanie dokumentácie pre rastlinnú výrobu</p><p class="osoba-kontakt"><a href="tel:+421910611922"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 910 611 922</a><a href="mailto:urbanovicova@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>urbanovicova@isat.sk</a></p></div></li><li class="osoba" data-oblasti="programovanie"><span class="inicialy" aria-hidden="true">DK</span><div><h4>Ing. Daniel Kiss</h4><p>Programátor</p><p class="osoba-kontakt"><a href="tel:+421908761127"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 908 761 127</a><a href="mailto:kiss@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>kiss@isat.sk</a></p></div></li><li class="osoba" data-oblasti="zvierata doplnkove"><span class="inicialy" aria-hidden="true">DŠ</span><div><h4>Mgr. Dominika Škulaviková</h4><p>Programátorka, odborná a systémová poradkyňa pre moduly Evidencia zvierat, Info-Správca, Obedy</p><p class="osoba-kontakt"><a href="tel:+421917313760"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 917 313 760</a><a href="mailto:skulavikova@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>skulavikova@isat.sk</a></p></div></li></ul></div>
+  <div class="skupina-osob"><h3>ISAT+ s.r.o.</h3><ul class="osoby"><li class="osoba" data-oblasti="kataster"><span class="inicialy" aria-hidden="true">MT</span><div><h4>Maroš Tkáč</h4><p>Konateľ spoločností ISAT+ s.r.o. a TM-Servis, hlavný vývojový projektant systémov Kataster_NET, GPS Kataster a ISAT-Podateľňa</p><p class="osoba-kontakt"><a href="tel:+421905325749"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 905 325 749</a><a href="mailto:tmservis@tmservis.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>tmservis@tmservis.sk</a></p></div></li><li class="osoba" data-oblasti="kataster"><span class="inicialy" aria-hidden="true">DT</span><div><h4>David Tkáč</h4><p>Technický administrátor a poradca pre Kataster_NET a nájomné zmluvy</p><p class="osoba-kontakt"><a href="tel:+421940838563"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 940 838 563</a><a href="mailto:podpora@tmservis.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>podpora@tmservis.sk</a></p></div></li></ul></div>
+  <div class="skupina-osob"><h3>Externí poradcovia</h3><ul class="osoby"><li class="osoba" data-oblasti="kataster"><span class="inicialy" aria-hidden="true">AP</span><div><h4>Mgr. Anton Polák, MBA</h4><p>Odborný a systémový poradca pre Kataster_NET a nájomné zmluvy</p><p class="osoba-kontakt"><a href="tel:+421905908546"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 905 908 546</a><a href="mailto:polak@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>polak@isat.sk</a></p></div></li><li class="osoba" data-oblasti="kataster"><span class="inicialy" aria-hidden="true">GP</span><div><h4>Gábor Pónya</h4><p>Odborný poradca pre kataster a nájomné zmluvy</p><p class="osoba-kontakt"><a href="tel:+421903135723"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 903 135 723</a><a href="mailto:ponya@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>ponya@isat.sk</a></p></div></li><li class="osoba" data-oblasti="vaha"><span class="inicialy" aria-hidden="true">MT</span><div><h4>Martin Tureček</h4><p>Programátor – modul El.VÁHA</p><p class="osoba-kontakt"><a href="tel:+421905625497"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 905 625 497</a><a href="mailto:turecek@isat.sk"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>turecek@isat.sk</a></p></div></li></ul></div>
+  <div class="skupina-osob"><h3>Právne poradenstvo</h3><ul class="osoby"><li class="osoba" data-oblasti="pravo"><span class="inicialy" aria-hidden="true">BŠ</span><div><h4>JUDr. Boris Štanglovič</h4><p>Právne poradenstvo</p><p class="osoba-kontakt"><a href="tel:+421917789944"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-phone"/></svg>+421 917 789 944</a><a href="mailto:judrstanglovic.ml@gmail.com"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-mail"/></svg>judrstanglovic.ml@gmail.com</a></p></div></li></ul></div>
+</div></section>
+
+<section class="sekcia sekcia--tmava" aria-labelledby="fakturacne-nadpis"><div class="obal">
+  <div class="hlava-sekcie"><h2 class="nadpis" id="fakturacne-nadpis">Fakturačné údaje</h2></div>
+  <div class="fakturacne">
+    <div class="panel"><h3>ISAT, s.r.o.</h3><dl class="udaje">
+      <dt>Sídlo</dt><dd>Radlinského 12, 949 01 Nitra</dd>
+      <dt>IČO</dt><dd class="cisla">35951265</dd><dt>DIČ</dt><dd class="cisla">2022047577</dd><dt>IČ DPH</dt><dd class="cisla">SK2022047577</dd>
+      <dt>Zápis</dt><dd>Obchodný register Okresného súdu Nitra, oddiel Sro, vložka č. 17012/N</dd>
+      <dt>Konateľ</dt><dd>Ing. Andrej Urbanovič, PhD.</dd></dl></div>
+    <div class="panel"><h3>ISAT+ s.r.o.</h3><dl class="udaje">
+      <dt>Sídlo</dt><dd>Radlinského 12, 949 01 Nitra</dd>
+      <dt>IČO</dt><dd class="cisla">46644105</dd><dt>DIČ</dt><dd class="cisla">2023510896</dd><dt>IČ DPH</dt><dd class="cisla">SK2023510896</dd>
+      <dt>Zápis</dt><dd>Obchodný register Okresného súdu Nitra, oddiel Sro, vložka č. 31480/N</dd>
+      <dt>Konatelia</dt><dd>Ing. Andrej Urbanovič, PhD., Maroš Tkáč</dd></dl></div>
+  </div>
+</div></section>
+</main>
+<footer class="paticka"><div class="obal">
+  <div class="paticka-hlavna">
+    <div class="paticka-firma">
+      <a class="paticka-logo" href="index.html"><img src="img/isat-logo.svg" alt="ISAT – úvodná stránka" width="105" height="30" loading="lazy"></a>
+      <p><strong>ISAT, s.r.o.</strong><br>Radlinského 12, 949 01 Nitra<br><span class="cisla">IČO 35951265 · DIČ 2022047577<br>IČ DPH SK2022047577</span></p>
+      <p class="paticka-kontakt"><a href="tel:+421911761114">+421 911 761 114</a><br><a href="mailto:isat@isat.sk">isat@isat.sk</a></p>
+    </div>
+    <nav class="paticka-moduly" aria-labelledby="pat-moduly"><h2 id="pat-moduly">Moduly ISAT-Holding</h2><ul><li><a href="agrocont.html">AgroCont</a></li><li><a href="kataster-net.html">Kataster_NET</a></li><li><a href="podatelna-gsaa.html">Podateľňa GSAA</a></li><li><a href="mapy.html">MAPY</a></li><li><a href="sklad.html">Sklad</a></li><li><a href="ams.html">AMS</a></li><li><a href="dochadzka.html">Dochádzka</a></li><li><a href="vykazy-prac.html">Výkazy prác</a></li><li><a href="el-vaha.html">El.VÁHA</a></li><li><a href="info-spravca.html">Info-Správca</a></li><li><a href="spravca-az.html">Správca-AZ</a></li><li><a href="evidencia-zvierat.html">Evidencia zvierat</a></li><li><a href="obedy.html">Obedy</a></li><li><a href="moduly.html">Všetky moduly</a></li></ul></nav>
+    <nav aria-labelledby="pat-podpora"><h2 id="pat-podpora">Podpora</h2><ul>
+      <li><a href="vzdialena-podpora.html">Vzdialená podpora</a></li>
+      <li><a href="na-stiahnutie.html">Na stiahnutie</a></li>
+      <li><a href="skolenia-a-seminare.html">Školenia</a></li>
+      <li><a href="https://spravca.isatplus.sk/Login.aspx">Videonávody <span class="paticka-pozn">(pre klientov)</span></a></li>
+      <li><a href="https://spravca.isatplus.sk/Login.aspx">Klientská zóna</a></li>
+      <li><a href="kontakty.html">Kontakty</a></li>
+    </ul></nav>
+    <nav aria-labelledby="pat-spolocnost"><h2 id="pat-spolocnost">Spoločnosť</h2><ul>
+      <li><a href="o-nas.html">O nás</a></li>
+      <li><a href="sluzby.html">Služby</a></li>
+      <li><a href="cenova-ponuka.html">Žiadosť o cenovú ponuku</a></li>
+      <li><a href="staznosti.html">Sťažnosti</a></li>
+      <li><a href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a></li>
+    </ul></nav>
+    <div><h2>Sledujte nás</h2><ul class="socialne">
+      <li><a href="https://www.facebook.com/ISATsro" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-facebook"/></svg>Facebook</a></li>
+      <li><a href="https://www.instagram.com/isat_sro_nitra/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-instagram"/></svg>Instagram</a></li>
+      <li><a href="https://www.linkedin.com/company/108579113/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="img/ikony.svg#isat-i-linkedin"/></svg>LinkedIn</a></li>
+    </ul></div>
+  </div>
+  <div class="novinky">
+    <div><h2 class="novinky-nadpis">Odoberajte novinky</h2><p>Novinky, termíny školení a dôležité lehoty priamo do vašej e-mailovej schránky.</p></div>
+    <form class="novinky-formular" action="mailto:isat@isat.sk" method="post" enctype="text/plain" data-mailto="isat@isat.sk" data-predmet="Prihlásenie na odber noviniek" data-nadpis="Prihlásenie na odber noviniek" data-hlaska="Otvoril sa váš e-mailový program so žiadosťou o odber noviniek. Stačí ju odoslať.">
+      <label for="novinky-email">Váš e-mail</label>
+      <div class="novinky-riadok" data-cast=""><input id="novinky-email" name="E-mail" type="email" autocomplete="email" required placeholder="meno@podnik.sk"><button class="tlacidlo tlacidlo--hlavne" type="submit">Odoberať</button></div>
+      <label class="suhlas"><input type="checkbox" required data-suhlas><span>Súhlasím so <a href="ochrana-osobnych-udajov.html">spracúvaním osobných údajov</a>.</span></label>
+      <p class="stav-formulara" role="status"></p>
+    </form>
+  </div>
 </div>
+<div class="paticka-statne"><div class="obal">
+  <p>Úzko spolupracujeme so štátnymi orgánmi</p>
+  <ul><li><a href="https://www.uksup.sk/" target="_blank" rel="noopener"><img src="img/partneri/uksup.webp" alt="ÚKSÚP – Ústredný kontrolný a skúšobný ústav poľnohospodársky" width="260" height="64" loading="lazy"></a></li><li><a href="https://www.apa.sk/" target="_blank" rel="noopener"><img src="img/partneri/ppa.webp" alt="PPA – Pôdohospodárska platobná agentúra" width="402" height="153" loading="lazy"></a></li><li class="logo-biele-pozadie"><a href="https://www.nppc.sk/" target="_blank" rel="noopener"><img src="img/partneri/nppc.webp" alt="NPPC – Národné poľnohospodárske a potravinárske centrum" width="480" height="131" loading="lazy"></a></li><li><a href="https://www.sppk.sk/" target="_blank" rel="noopener"><img src="img/partneri/sppk.webp" alt="SPPK – Slovenská poľnohospodárska a potravinárska komora" width="100" height="67" loading="lazy"></a></li></ul>
+</div></div>
+<div class="obal">
+  <div class="paticka-spodok">
+    <p>© 2026 ISAT, s.r.o. Všetky práva vyhradené.</p>
+    <nav aria-label="Právne informácie"><a href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a><a href="staznosti.html">Sťažnosti</a></nav>
+  </div>
+</div></footer>
+<script src="js/isat.js" defer></script>
 </body>
 </html>
