@@ -215,17 +215,48 @@
       var hodnota = polePredmetu && d.getElementById(polePredmetu);
       if (hodnota && hodnota.value.trim()) predmet += ' – ' + hodnota.value.trim();
 
-      window.location.href = 'mailto:' + form.getAttribute('data-mailto') +
-        '?subject=' + encodeURIComponent(predmet) +
-        '&body=' + encodeURIComponent(riadky.join('\n'));
-
       var stav = form.querySelector('.stav-formulara');
-      if (stav) {
-        stav.hidden = false;
-        stav.textContent = form.getAttribute('data-hlaska') ||
+      var ukaz = function (sprava) { if (stav) { stav.hidden = false; stav.textContent = sprava; } };
+
+      // Záloha: ak server formuláre ešte neprijíma, otvorí sa e-mailový program ako doteraz.
+      var cezEmail = function () {
+        window.location.href = 'mailto:' + form.getAttribute('data-mailto') +
+          '?subject=' + encodeURIComponent(predmet) +
+          '&body=' + encodeURIComponent(riadky.join('\n'));
+        ukaz(form.getAttribute('data-hlaska') ||
           'Otvoril sa váš e-mailový program s vyplnenou správou. Stačí ju odoslať. ' +
-          'Ak sa nič neotvorilo, napíšte nám na isat@isat.sk alebo zavolajte na +421 911 761 114.';
-      }
+          'Ak sa nič neotvorilo, napíšte nám na isat@isat.sk alebo zavolajte na +421 911 761 114.');
+      };
+
+      // Odoslanie na server: údaje sa uložia, prídu nám e-mailom a odosielateľovi príde potvrdenie.
+      var email = form.querySelector('input[type="email"]');
+      var tlacidlo = form.querySelector('[type="submit"]');
+      if (!window.fetch || !email) { cezEmail(); return; }
+      if (tlacidlo) tlacidlo.disabled = true;
+      ukaz('Odosielame…');
+      fetch('/api/formular', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ typ: form.getAttribute('data-typ'), email: email.value.trim(), predmet: predmet, text: riadky.join('\n') })
+      }).then(function (r) {
+        return r.json().catch(function () { return {}; }).then(function (j) { return { status: r.status, j: j }; });
+      }).then(function (o) {
+        if (tlacidlo) tlacidlo.disabled = false;
+        if (o.j.ok) {
+          var adresa = email.value.trim();
+          form.reset();
+          ukaz(o.j.email === false
+            ? 'Ďakujeme, vašu správu sme dostali.'
+            : 'Ďakujeme, vašu správu sme dostali. Potvrdenie sme vám poslali na ' + adresa + '.');
+        } else if (o.status === 400) {
+          ukaz('Správu sa nepodarilo odoslať. Skontrolujte, prosím, e-mailovú adresu a vyplnené polia.');
+        } else {
+          cezEmail();
+        }
+      }).catch(function () {
+        if (tlacidlo) tlacidlo.disabled = false;
+        cezEmail();
+      });
     });
   });
 })();
