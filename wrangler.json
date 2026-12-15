@@ -1,8 +1,11 @@
    {
      "name": "isat-web",
      "compatibility_date": "2026-11-01",
+     "main": "src/index.js",
+     "keep_vars": true,
      "assets": {
-       "directory": "./public"
+       "directory": "./public",
+       "binding": "ASSETS"
      },
      "previews": {}
    }
